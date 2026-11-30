@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Iorio Lt-7, Anthony (ADC/DP/HM) — Work Roster
+X-WR-CALNAME:Iorio Lt-7, Anthony (ADC/DP/HM/LFTI) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-11-27
-X-ROSTER-THROUGH:2027-11-29
+X-ROSTER-THROUGH:2027-11-30
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · S36 · Lieutenant
 DTSTART:20261129T123000Z
@@ -2614,6 +2614,28 @@ DESCRIPTION:Employee: Iorio Lt-7\, Anthony (ADC/DP/HM/LFTI)\nRoster date:
  PM)\nSalas 4\, Joshua (EO/FTOPM/HM/PM)\nSwiger 12\, Daniel (EO/TO)\nTwardo
  wski 12\, Derek (EO/PM/TO)
 LAST-MODIFIED:20261127T094503Z
+LOCATION:Station 36 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station 36 Assignment · LT-S36
+DTSTART:20271130T123000Z
+DTEND:20271201T123000Z
+DTSTAMP:20261130T094647Z
+UID:bd1a99d1-b146-5ea6-a011-72ce21b066a4@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Iorio Lt-7\, Anthony (ADC/DP/HM/LFTI)\nRoster date: 
+ 2027-11-30\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-S36
+ \nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff a
+ t Station 36:\nDean 8\, James (AL/EO/TO/TRT)\nFazekas Lt-7\, Brian (ALR36/
+ PM)\nSalas 4\, Joshua (EO/FTOPM/HM/PM)\nSwiger 12\, Daniel (EO/TO)\nTwardo
+ wski 12\, Derek (EO/PM/TO)
+LAST-MODIFIED:20261130T094647Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
