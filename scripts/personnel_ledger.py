@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 import re
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+from unit_call_intervals import segments as interval_segments
 
 ROOT = Path(__file__).resolve().parents[1]
 STAFFING = ROOT / "docs" / "staffing"
@@ -127,14 +128,16 @@ def attribute(day, stats, rosters):
     unassigned = []
     records = []
     known_unit_keys = set()
-    for key in sorted(keys):
+    attributed_unit_keys = set()
+    work = [(key, part) for key in sorted(keys)
+            for part in (interval_segments(intervals.get(key)) or [{}])]
+    for key, interval in work:
         if "|" not in key:
             continue
         incident, raw_unit = key.rsplit("|", 1)
         unit = normalize_unit(raw_unit)
         event = events.get(key) or {}
         event = event if isinstance(event, dict) else {"timestamp": event}
-        interval = intervals.get(key) or {}
         scope = str(interval.get("duration_scope") or "").lower().replace("-", "_")
         unit_duration = bool(interval) and not interval.get("unit_duration_unavailable") and scope not in {"incident", "incident_wide"} and interval.get("source") != "incident_csv_involved"
         start = timestamp((interval.get("start") if unit_duration else None) or event.get("timestamp"))
@@ -169,6 +172,8 @@ def attribute(day, stats, rosters):
             crew.setdefault(pid, entry)
         call["crew"] = [{"id": pid, "name": names[pid], "position": entry.get("rank") or ""}
                         for pid, entry in sorted(crew.items())]
+        if crew:
+            attributed_unit_keys.add((incident, unit))
         if not crew or conflicting:
             unassigned.append({"incident_id": incident, "unit": unit, "start": call["start"],
                                "reason": "Conflicting unit assignments" if conflicting else "No matching operational roster interval",
@@ -185,6 +190,9 @@ def attribute(day, stats, rosters):
                                                     "from": entry["start"], "through": entry["end"]})
             if start < timestamp(person_call["start"]):
                 person_call["start"] = call["start"]
+            if end and (not person_call.get("end") or end > timestamp(person_call["end"])):
+                person_call["end"] = call["end"]
+            person_call["ongoing"] = person_call.get("ongoing", False) or call["ongoing"]
             if end:
                 right = min(end, entry["finish"])
                 person_call["duration_intervals"].append((start.isoformat(), right.isoformat()))
@@ -209,7 +217,7 @@ def attribute(day, stats, rosters):
     total_calls = sum(int(value or 0) for value in (stats.get("calls") or {}).values())
     return {"people": people, "records": records,
             "coverage": {"date": str(day), "roster_dates": sorted(covered), "unit_calls": total_calls,
-                         "timed_unit_calls": len(known_unit_keys), "attributed_unit_calls": sum(bool(c["crew"]) for c in records),
+                         "timed_unit_calls": len(known_unit_keys), "attributed_unit_calls": len(attributed_unit_keys),
                          "unattributed": unassigned, "missing_call_records": max(0, total_calls-len(known_unit_keys)),
                          "roster_complete": {str(day-dt.timedelta(days=1)), str(day)} <= covered}}
 

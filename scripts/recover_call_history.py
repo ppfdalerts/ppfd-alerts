@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 import personnel_ledger as ledger
+from unit_call_intervals import retain_timeline_call
 
 
 def period_day(period):
@@ -37,19 +38,9 @@ def extract_period(period, day):
         result["after_0000"][unit] = int(row.get("after_0000") or 0)
         result["ride_in_count"][unit] = row.get("ride_in_count")
         for call in row.get("call_timeline", []):
-            if not call.get("incident_id") or not call.get("start"):
-                continue
-            key = str(call["incident_id"]) + "|" + unit
-            counted.add(key)
-            result["call_events"][key] = {"timestamp": call["start"], "source": call.get("source") or "public_github_snapshot",
-                                           "type": call.get("type"), "location": call.get("location")}
-            if call.get("duration_known") and not call.get("unit_duration_unavailable") and call.get("end"):
-                result["call_intervals"][key] = {"start": call["start"], "end": call["end"],
-                                                   "duration_sec": call.get("duration_sec"), "duration_scope": "unit",
-                                                   "source": call.get("source") or "public_github_snapshot",
-                                                   "ongoing": bool(call.get("ongoing"))}
-    result["counted_calls"] = sorted(counted)
-    result["recovery"] = {"date": str(day), "source": "published_github_timeline", "incident_records": len(counted),
+            retain_timeline_call(result, unit, call, "public_github_snapshot")
+    result["counted_calls"] = sorted(result["call_events"])
+    result["recovery"] = {"date": str(day), "source": "published_github_timeline", "incident_records": len(result["call_events"]),
                            "unit_calls": sum(result["calls"].values())}
     return result
 
