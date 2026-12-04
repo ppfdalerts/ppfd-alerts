@@ -6,7 +6,6 @@ import math
 from collections import defaultdict
 from pathlib import Path
 import argparse
-from unit_call_intervals import segments as interval_segments
 
 
 SHIFT_HOUR = 7
@@ -1360,11 +1359,8 @@ def _daily_call_activity(stats_dir: Path, shift_date: datetime.date, now: dateti
     records_by_unit: dict[str, list[dict]] = defaultdict(list)
     seen_keys: set[str] = set()
 
-    # One incident/unit keeps one count, with a separate bar for each observed
-    # stint. Rejoining must neither overwrite the first bar nor fill its gap.
-    work = [(key, part) for key in dict.fromkeys([*raw_events, *intervals])
-            for part in (interval_segments(intervals.get(key)) or [{}])]
-    for key, interval_value in work:
+    event_items = list(raw_events.items())
+    for key, event in event_items:
         text_key = str(key)
         if "|" not in text_key:
             continue
@@ -1372,8 +1368,8 @@ def _daily_call_activity(stats_dir: Path, shift_date: datetime.date, now: dateti
         unit = _normalize_unit_code(raw_unit)
         if unit not in WATCH_SET:
             continue
-        event = raw_events.get(text_key) or {}
         event_value = event if isinstance(event, dict) else {"timestamp": event}
+        interval_value = intervals.get(text_key, {})
         unit_duration = _interval_has_unit_duration(interval_value)
         start = _parse_activity_datetime(
             (interval_value.get("start") if unit_duration else None) or event_value.get("timestamp")
@@ -1404,6 +1400,36 @@ def _daily_call_activity(stats_dir: Path, shift_date: datetime.date, now: dateti
         }
         records_by_unit[unit].append(record)
         seen_keys.add(text_key)
+
+    # Preserve an interval if a legacy file has one but its event ledger is absent.
+    for key, interval_value in intervals.items():
+        if key in seen_keys or "|" not in key:
+            continue
+        _incident_id, raw_unit = key.rsplit("|", 1)
+        unit = _normalize_unit_code(raw_unit)
+        if unit not in WATCH_SET:
+            continue
+        start = _parse_activity_datetime(interval_value.get("start"))
+        unit_duration = _interval_has_unit_duration(interval_value)
+        end = _parse_activity_datetime(interval_value.get("end")) if unit_duration else None
+        if start is None:
+            continue
+        clipped_start = max(start, shift_base)
+        clipped_end = min(end, shift_end) if end is not None else None
+        duration_known = clipped_end is not None
+        records_by_unit[unit].append(
+            {
+                "incident_id": str(_incident_id),
+                "start": clipped_start.isoformat(),
+                "end": clipped_end.isoformat() if clipped_end is not None else None,
+                "duration_sec": round((clipped_end - clipped_start).total_seconds(), 1) if clipped_end is not None else None,
+                "ongoing": False,
+                "duration_known": duration_known,
+                "source": interval_value.get("source") or "call_interval",
+                "duration_scope": "unit" if unit_duration else interval_value.get("duration_scope"),
+                "unit_duration_unavailable": not unit_duration,
+            }
+        )
 
     activity: dict[str, dict] = {}
     for unit, records in records_by_unit.items():
@@ -1473,11 +1499,6 @@ def _attach_daily_call_frequency(period_payload: dict, stats_dir: Path, shift_da
 def _attach_daily_call_activity(period_payload: dict, stats_dir: Path, shift_date: datetime.date, now: datetime.datetime) -> None:
     frequency = _daily_call_frequency(stats_dir, shift_date, now)
     activity = _daily_call_activity(stats_dir, shift_date, now)
-    try:
-        source = json.loads((stats_dir / f"shift_stats_{shift_date:%Y-%m-%d}.json").read_text(encoding="utf-8"))
-        period_payload.setdefault("meta", {})["call_recording_version"] = source.get("call_recording_version")
-    except (OSError, ValueError):
-        pass
     for row in period_payload.get("rows", []) or []:
         unit = row.get("unit")
         row["call_frequency"] = frequency.get(unit, [])
@@ -1490,12 +1511,11 @@ def _attach_daily_call_activity(period_payload: dict, stats_dir: Path, shift_dat
         # daily-row read and the timeline read.  If that happens at the exact
         # moment a call clears, keep this published snapshot internally
         # consistent by incorporating the authoritative completed interval.
-        completed = defaultdict(float)
-        open_incidents = {r.get("incident_id") for r in row["call_timeline"] if r.get("ongoing")}
-        for record in row["call_timeline"]:
-            if record.get("duration_sec") is not None and not record.get("ongoing"):
-                completed[record.get("incident_id")] += float(record["duration_sec"])
-        completed_durations = [seconds for incident, seconds in completed.items() if incident not in open_incidents]
+        completed_durations = [
+            float(record.get("duration_sec"))
+            for record in row["call_timeline"]
+            if record.get("duration_sec") is not None and not record.get("ongoing")
+        ]
         if completed_durations:
             timeline_max_min = round(max(completed_durations) / 60.0, 1)
             if row.get("max_min") is None or timeline_max_min > float(row.get("max_min") or 0):
