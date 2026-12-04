@@ -2,10 +2,6 @@ import os, json, time, datetime, requests, certifi, re, sys, uuid, random, hashl
 from collections import defaultdict
 from typing import Dict, Any, List, Set, Tuple
 from requests.exceptions import ReadTimeout
-from scripts.unit_call_intervals import (
-    RECORDING_VERSION, completed_seconds, has_completed_segment,
-    merge_interval, segments as interval_segments,
-)
 
 def _open_log_with_retry(filename: str, attempts: int = 10, delay: float = 0.2):
     import time as _t
@@ -924,13 +920,6 @@ def _retire_orphaned_call_intervals(intervals, active_keys, retired_at):
         })
         if retired_iso:
             replacement["retired_at"] = retired_iso
-        if interval.get("segments"):
-            parts = interval_segments(interval)
-            for part in parts:
-                if part.get("ongoing"):
-                    part.update(end=None, ongoing=False, unit_duration_unavailable=True,
-                                duration_scope="unknown", source="live_911_orphaned")
-            replacement = merge_interval({}, {**replacement, "segments": parts})
         intervals[key] = replacement
         retired += 1
     return retired
@@ -963,9 +952,7 @@ def _stats_save(fp, calls, dur, after, max_sec, transporting_count=None, at_hosp
                     existing = call_intervals.get(key)
                     incoming_is_unit = _interval_has_unit_duration(value)
                     existing_is_unit = _interval_has_unit_duration(existing)
-                    if incoming_is_unit and value.get("segments"):
-                        call_intervals[key] = merge_interval(existing if existing_is_unit else {}, value)
-                    elif (
+                    if (
                         not isinstance(existing, dict)
                         or value.get("unit_duration_unavailable")
                         or (incoming_is_unit and not existing_is_unit)
@@ -993,23 +980,20 @@ def _stats_save(fp, calls, dur, after, max_sec, transporting_count=None, at_hosp
                     continue
                 key = f"{incident_id}|{unit}"
                 existing = saved_intervals.get(key)
-                saved_intervals[key] = merge_interval(
-                    existing if _interval_has_unit_duration(existing) else {}, {
+                if not isinstance(existing, dict) or not _interval_has_unit_duration(existing) or not existing.get("end"):
+                    saved_intervals[key] = {
                         "start": started.isoformat(),
                         "end": None,
                         "duration_sec": None,
                         "ongoing": True,
                         "source": "live_911",
                         "duration_scope": "unit",
-                    })
-                if "CALL_INTERVALS" in globals():
-                    CALL_INTERVALS[key] = saved_intervals[key]
+                    }
         call_intervals = saved_intervals
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         with open(fp + ".tmp", "w") as f:
             json.dump(
                 {
-                    "call_recording_version": RECORDING_VERSION,
                     "calls": calls,
                     "dur_sec": dur,
                     "after_0000": after,
@@ -1134,17 +1118,11 @@ def _record_completed_duration(uid: str, rec: dict, dur_sec: float):
     }
 
     if target_date == SHIFT_DT.date():
-        previous = CALL_INTERVALS.get(interval_key, {}) if interval_key else {}
-        if not _interval_has_unit_duration(previous):
-            previous = {}
-        combined = merge_interval(previous, interval)
-        added_seconds = max(0.0, completed_seconds(combined) - completed_seconds(previous))
         if interval_key:
-            CALL_INTERVALS[interval_key] = combined
-        DUR_SEC[uid] += added_seconds
-        MAX_SEC[uid] = max(float(MAX_SEC.get(uid, 0) or 0), completed_seconds(combined))
-        if not has_completed_segment(previous):
-            DURATION_KNOWN_CALLS[uid] += 1
+            CALL_INTERVALS[interval_key] = interval
+        DUR_SEC[uid] += dur_sec
+        MAX_SEC[uid] = max(float(MAX_SEC.get(uid, 0) or 0), float(dur_sec))
+        DURATION_KNOWN_CALLS[uid] += 1
         _stats_save(
             STATS_FN,
             CALLS,
@@ -1159,7 +1137,7 @@ def _record_completed_duration(uid: str, rec: dict, dur_sec: float):
         )
         if pkeys:
             for pkey in pkeys:
-                P_DUR_SEC[pkey] += added_seconds
+                P_DUR_SEC[pkey] += dur_sec
                 P_MAX_SEC[pkey] = max(float(P_MAX_SEC.get(pkey, 0) or 0), float(dur_sec))
             _pstats_save(
                 P_STATS_FN,
@@ -1178,17 +1156,11 @@ def _record_completed_duration(uid: str, rec: dict, dur_sec: float):
     old = _stats_load(old_stats_fn)
     old_calls, old_dur, old_after, old_max, old_transport, old_hospital, old_ride, old_known, old_counted = old
     old_intervals = _call_intervals_load(old_stats_fn)
-    previous = old_intervals.get(interval_key, {}) if interval_key else {}
-    if not _interval_has_unit_duration(previous):
-        previous = {}
-    combined = merge_interval(previous, interval)
-    added_seconds = max(0.0, completed_seconds(combined) - completed_seconds(previous))
     if interval_key:
-        old_intervals[interval_key] = combined
-    old_dur[uid] += added_seconds
-    old_max[uid] = max(float(old_max.get(uid, 0) or 0), completed_seconds(combined))
-    if not has_completed_segment(previous):
-        old_known[uid] += 1
+        old_intervals[interval_key] = interval
+    old_dur[uid] += dur_sec
+    old_max[uid] = max(float(old_max.get(uid, 0) or 0), float(dur_sec))
+    old_known[uid] += 1
     _stats_save(
         old_stats_fn,
         old_calls,
@@ -1209,7 +1181,7 @@ def _record_completed_duration(uid: str, rec: dict, dur_sec: float):
         for pkey in pkeys:
             if pkey in PERSONNEL_NAMES and pkey not in old_names:
                 old_names[pkey] = PERSONNEL_NAMES[pkey]
-            old_pdur[pkey] += added_seconds
+            old_pdur[pkey] += dur_sec
             old_pmax[pkey] = max(float(old_pmax.get(pkey, 0) or 0), float(dur_sec))
         _pstats_save(
             old_pstats_fn,
@@ -1222,16 +1194,6 @@ def _record_completed_duration(uid: str, rec: dict, dur_sec: float):
             old_phospital,
             old_pride,
         )
-
-
-def _claim_unit_call(incident_id: str, unit: str) -> bool:
-    """A rejoined unit keeps the same incident credit, including after restart."""
-    key = f"{incident_id}|{unit}"
-    if key in COUNTED_CALLS:
-        return False
-    COUNTED_CALLS.add(key)
-    CALLS[unit] += 1
-    return True
 
 
 def _finish_active_call(key: tuple[str, str], ended_at: datetime.datetime, event_name: str = "available") -> bool:
@@ -1929,8 +1891,7 @@ while not TEST_MODE:
                     except Exception: before_shift = False
                     # Units added after an incident was already being tracked
                     # start when first observed, not at the incident receive time.
-                    returning_unit = f"{iid}|{uid}" in COUNTED_CALLS
-                    start_time = now if incident_was_tracked or returning_unit else (rcv or now)
+                    start_time = now if incident_was_tracked else (rcv or now)
                     ACTIVE[key] = rec = {
                         "incident_id": iid,
                         "status": status,
@@ -1951,7 +1912,9 @@ while not TEST_MODE:
                             rec["personnel_keys"] = [p[0] for p in personnel]
                             for pkey, pname in personnel:
                                 PERSONNEL_NAMES[pkey] = pname
-                        if _claim_unit_call(iid, uid):
+                        if not already_counted:
+                            COUNTED_CALLS.add(counted_key)
+                            CALLS[uid] += 1
                             call_timestamp = (rcv or now).isoformat()
                             CALL_TIMES[uid].append(call_timestamp)
                             CALL_EVENTS[counted_key] = {
@@ -1998,9 +1961,8 @@ while not TEST_MODE:
                                 P_RIDE_IN_COUNT,
                             )
                         unit_status_changed, personnel_status_changed = _record_ride_in_status(uid, rec, status)
-                        # Rejoining is new activity even when its incident
-                        # credit was already recorded. Persist it immediately.
-                        _stats_save(
+                        if (not already_counted) or unit_status_changed or personnel_status_changed:
+                            _stats_save(
                             STATS_FN,
                             CALLS,
                             DUR_SEC,
@@ -2012,7 +1974,7 @@ while not TEST_MODE:
                             DURATION_KNOWN_CALLS,
                             COUNTED_CALLS,
                             )
-                        stats_dirty = True
+                            stats_dirty = True
                         if personnel or personnel_status_changed:
                             _pstats_save(
                                 P_STATS_FN,
