@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Killian 2, Landon — Work Roster
+X-WR-CALNAME:Killian 2, Landon (PROBY) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-12-03
@@ -11,22 +11,43 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · R33 · FD Firefighter
 DTSTART:20261203T123000Z
 DTEND:20261204T123000Z
-DTSTAMP:20261204T193203Z
+DTSTAMP:20261206T130208Z
+UID:038695b8-341c-536f-9a8b-978350c7221b@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Killian 2\, Landon (PROBY)\nRoster date: 2026-12-03
+ \nUnit: R33\nShift: B shift 12/06/2026\nPosition: FD Firefighter\nWork cod
+ e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
+ 33:\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) (12/03 07:30 EST – 12
+ /03 07:45 EST\; 12/03 13:00 EST – 12/03 13:15 EST)\nTaylor Lt-5\, Christ
+ opher (ADC/ALR36/HM/LFTI/PM) (12/03 07:30 EST – 12/03 07:45 EST)\nSagan 
+ 11\, Christopher (HM/PM) — R33\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) 
+ — T33\nHamm 3\, Christina (.PROV/PM) — T33\nOyer 12\, Matthew (EO/HM/T
+ O) — T33
+LAST-MODIFIED:20261206T130208Z
+LOCATION:R33
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · R33 · FD Firefighter
+DTSTART:20261203T123000Z
+DTEND:20261204T123000Z
+DTSTAMP:20261206T130208Z
 UID:a37fbca0-c24f-549e-a414-bae35d6751fa@telestaff-calendar-sync
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Killian 2\, Landon (PROBY)\nRoster date: 2026-12-03
  \nUnit: R33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\nCo
- de description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nTaylor
-  Lt-5\, Christopher (ADC/ALR36/HM/LFTI/PM) (12/03 07:30 EST – 12/03 07:4
- 5 EST)\nSagan 11\, Christopher (HM/PM) — R33\nBrooke Lt-7\, Timothy (ADC
- /ALR36/HM/PM) — T33\nHamm 3\, Christina (.PROV/PM) — T33\nOyer 12\, Ma
- tthew (EO/HM/TO) — T33
-LAST-MODIFIED:20261204T193203Z
+ de description: FD Regular Duty FDRD
+LAST-MODIFIED:20261206T130208Z
 LOCATION:R33
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -207,18 +228,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 5
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261201T180153Z
+DTSTAMP:20261206T130208Z
 UID:039d6373-0028-5fae-9d6f-55f6741ce443@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Killian 2\, Landon (PROBY)\nRoster date: 2026-12-27
  \nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 5\nWork code
  : FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 3
- 3:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LFTI
- /LR/PM/SWAT/TRT)\nHamm 3\, Christina (.PROV/PM)\nPavao 4\, Ryan (PM/SWAT)
- \nSagan 11\, Christopher (HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
-LAST-MODIFIED:20261201T180153Z
+ 3:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nHamm 3\, Christina (.PROV/PM)
+ \nOyer 12\, Matthew (EO/HM/TO)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, Chris
+ topher (HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
+LAST-MODIFIED:20261206T130208Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
