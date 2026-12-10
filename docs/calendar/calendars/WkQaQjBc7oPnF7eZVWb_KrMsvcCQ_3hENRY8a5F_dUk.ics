@@ -2,66 +2,46 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Nestor Lt-5, Jared (ALR36/LFTI/PM/SWAT/TRT) — Work Roster
+X-WR-CALNAME:Nestor Lt-5, Jared (ALR36/PM/SWAT/TRT) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-04
-X-ROSTER-THROUGH:2027-12-07
+X-ROSTER-FROM:2026-12-07
+X-ROSTER-THROUGH:2027-12-10
 BEGIN:VEVENT
-SUMMARY:🩷 VAS · Station 36 Assignment · LT-E36
-DTSTART:20261206T123000Z
-DTEND:20261207T123000Z
-DTSTAMP:20261207T210209Z
-UID:274e53c9-45e0-5011-9c89-76023a6c03b5@telestaff-calendar-sync
-SEQUENCE:0
-CATEGORIES:.VAS
-COLOR:deeppink
-DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/PM/SWAT/TRT)\nRoster date
- : 2026-12-06\nUnit: Station 36 Assignment\nShift: B shift 12/07/2026\nPosi
- tion: LT-E36\nWork code: .VAS\nCode description: FD Vacation - Union - Sch
- eduled VAS
-LAST-MODIFIED:20261207T210209Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FF0083
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🩷 VAS · Station 34 Assignment · 34-LT
-DTSTART:20261206T123000Z
-DTEND:20261207T123000Z
-DTSTAMP:20261207T210209Z
-UID:4080039d-0264-5d13-a84c-1c066f39402d@telestaff-calendar-sync
-SEQUENCE:5
-CATEGORIES:.VAS
-COLOR:deeppink
-DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/PM/SWAT/TRT)\nRoster date
- : 2026-12-06\nUnit: Station 34 Assignment\nShift: B shift\nPosition: 34-LT
- \nWork code: .VAS\nCode description: FD Vacation - Union - Scheduled VAS
-LAST-MODIFIED:20261207T210209Z
-LOCATION:Station 34 Assignment
+SUMMARY:⬜ FDRD · E34
+DTSTART:20261209T223000Z
+DTEND:20261210T123000Z
+DTSTAMP:20261209T120145Z
+UID:3706a019-4c7c-5205-9c3e-42738e650120@telestaff-calendar-sync
+SEQUENCE:1
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
+  date: 2026-12-09\nUnit: E34\nShift: B shift 12/08/2026\nPosition: \nWork 
+ code: FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261209T120145Z
+LOCATION:E34
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
-X-ROSTER-COLOR:#FF0083
+X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E34
 DTSTART:20261209T223000Z
 DTEND:20261210T123000Z
-DTSTAMP:20261204T080159Z
+DTSTAMP:20261209T123143Z
 UID:5913d94f-d9f0-5e0e-af9a-32231b2c91b8@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:12
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
   date: 2026-12-09\nUnit: E34\nShift: B shift\nPosition: \nWork code: FDRD
- \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nHo
- ughtaling 4\, Kent (EO/PM/TRT) — E34\nSchultz 12\, Daniel (AL/EO/HM/TRT)
-  — E34\nBrennan 6\, Riley (EO/TRT) — R34\nTeramae 9\, Zachary (AL/ALR3
- 6/DP/FTOPM/HM/PM/TRT) — R34
-LAST-MODIFIED:20261204T080159Z
+ \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nSc
+ hultz 12\, Daniel (AL/EO/HM/TRT) — E34\nStephens 3\, Mark (.PROV/PM) —
+  E34\nBrennan 6\, Riley (EO/TRT) — R34\nHoughtaling 4\, Kent (EO/PM/TRT)
+  — R34
+LAST-MODIFIED:20261209T123143Z
 LOCATION:E34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -72,18 +52,20 @@ BEGIN:VEVENT
 SUMMARY:🟩 TRNGSW · Station 34 Assignment · 34-LT
 DTSTART:20261209T123000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261204T080159Z
+DTSTAMP:20261210T120142Z
 UID:d9436a66-2c89-5b4d-90ef-bf1d2874dad8@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:13
 CATEGORIES:TRNGSW
 COLOR:lime
 DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
   date: 2026-12-09\nUnit: Station 34 Assignment\nShift: B shift\nPosition: 
  34-LT\nWork code: TRNGSW\nCode description: FD Training - SWAT TRNGSW\n\nO
- ther staff at Station 34:\nPavao 4\, Ryan (PM/SWAT)\nBrennan 6\, Riley (EO
- /TRT) — E34\nHoughtaling 4\, Kent (EO/PM/TRT) — E34\nSchultz 12\, Dani
- el (AL/EO/HM/TRT) — E34
-LAST-MODIFIED:20261204T080159Z
+ ther staff at Station 34:\nMello 8\, Elisa (EO/TRT) (12/09 07:30 EST – 1
+ 2/09 08:00 EST)\nPavao 4\, Ryan (PM/SWAT)\nWeaver Lt-7\, William (ADC/LFTI
+ /TRT) (12/09 07:30 EST – 12/09 08:15 EST)\nBrennan 6\, Riley (EO/TRT) 
+ — E34\nHoughtaling 4\, Kent (EO/PM/TRT) — E34\nSchultz 12\, Daniel (AL
+ /EO/HM/TRT) — E34
+LAST-MODIFIED:20261210T120142Z
 LOCATION:Station 34 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -91,23 +73,42 @@ X-ROSTER-COLOR:#00FF00
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · LR36 · LR36
+SUMMARY:🟩 TRNGSW · Station 34 Assignment · 34-LT
+DTSTART:20261209T123000Z
+DTEND:20261209T223000Z
+DTSTAMP:20261209T120145Z
+UID:ee7d4bb2-5761-5159-8a12-9001d96fde34@telestaff-calendar-sync
+SEQUENCE:1
+CATEGORIES:TRNGSW
+COLOR:lime
+DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
+  date: 2026-12-09\nUnit: Station 34 Assignment\nShift: B shift 12/08/2026
+ \nPosition: 34-LT\nWork code: TRNGSW\nCode description: FD Training - SWAT
+  TRNGSW
+LAST-MODIFIED:20261209T120145Z
+LOCATION:Station 34 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#00FF00
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E34 · Lieutenant
 DTSTART:20261212T123000Z
 DTEND:20261213T123000Z
-DTSTAMP:20261207T010213Z
+DTSTAMP:20261210T040147Z
 UID:4f799737-201b-5982-9b3a-b4df75db9713@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:9
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
-  date: 2026-12-12\nUnit: LR36\nShift: B shift\nPosition: LR36\nWork code: 
- FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:
- \nDudley 12\, Richard (AL/EO) — E36\nMurphy 4\, Sean (FTOPM/PM) — E36
- \nRichardson 12\, David (DP/EO/HM/TO) — E36\nHuffman Lt-5\, Christopher 
- (SWAT) — S36\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM) — S36\nTwardow
- ski 3\, Tate (.PROV/PM) — S36
-LAST-MODIFIED:20261207T010213Z
-LOCATION:LR36
+  date: 2026-12-12\nUnit: E34\nShift: B shift\nPosition: Lieutenant\nWork c
+ ode: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Statio
+ n 34:\nHoughtaling 4\, Kent (EO/PM/TRT) — E34\nSchultz 12\, Daniel (AL/E
+ O/HM/TRT) — E34\nKillian 2\, Landon (PROBY) — R34\nPavao 4\, Ryan (PM/
+ SWAT) — R34
+LAST-MODIFIED:20261210T040147Z
+LOCATION:E34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -471,25 +472,47 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-LT
-DTSTART:20270120T123000Z
+SUMMARY:⬜ FDRD · Station 34 Assignment
+DTSTART:20270120T223000Z
 DTEND:20270121T123000Z
-DTSTAMP:20261117T033632Z
-UID:f0981dd0-3b35-5edd-a0fd-908842d9137d@telestaff-calendar-sync
-SEQUENCE:4
+DTSTAMP:20261210T094457Z
+UID:56fa058e-1c1e-5854-b224-de464c373c27@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
   date: 2027-01-20\nUnit: Station 34 Assignment\nShift: B shift\nPosition: 
- 34-LT\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther st
- aff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Kent (EO/P
- M/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTeramae 9\, Zachary (AL/ALR36/
- DP/FTOPM/HM/PM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
-LAST-MODIFIED:20261117T033632Z
+ \nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff a
+ t Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Kent (EO/PM/TRT
+ )\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTeramae 9\, Zachary (AL/ALR36/DP/FT
+ OPM/HM/PM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
+LAST-MODIFIED:20261210T094457Z
 LOCATION:Station 34 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟩 TRNGSW · Station 34 Assignment · 34-LT
+DTSTART:20270120T123000Z
+DTEND:20270120T223000Z
+DTSTAMP:20261210T094457Z
+UID:f0981dd0-3b35-5edd-a0fd-908842d9137d@telestaff-calendar-sync
+SEQUENCE:5
+CATEGORIES:TRNGSW
+COLOR:lime
+DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
+  date: 2027-01-20\nUnit: Station 34 Assignment\nShift: B shift\nPosition: 
+ 34-LT\nWork code: TRNGSW\nCode description: FD Training - SWAT TRNGSW\n\nO
+ ther staff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Ken
+ t (EO/PM/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTeramae 9\, Zachary (AL
+ /ALR36/DP/FTOPM/HM/PM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
+LAST-MODIFIED:20261210T094457Z
+LOCATION:Station 34 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#00FF00
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
@@ -3163,6 +3186,28 @@ DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
  M/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTeramae 9\, Zachary (AL/ALR36/
  DP/FTOPM/HM/PM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
 LAST-MODIFIED:20261207T094526Z
+LOCATION:Station 34 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station 34 Assignment · 34-LT
+DTSTART:20271210T123000Z
+DTEND:20271211T123000Z
+DTSTAMP:20261210T094457Z
+UID:1ae044c6-6489-5415-a62b-897cb10c86aa@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Nestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nRoster
+  date: 2027-12-10\nUnit: Station 34 Assignment\nShift: B shift\nPosition: 
+ 34-LT\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther st
+ aff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Kent (EO/P
+ M/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTeramae 9\, Zachary (AL/ALR36/
+ DP/FTOPM/HM/PM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
+LAST-MODIFIED:20261210T094457Z
 LOCATION:Station 34 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
