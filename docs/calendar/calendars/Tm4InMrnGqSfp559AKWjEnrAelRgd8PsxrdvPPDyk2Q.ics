@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Riley Lt-7, Christopher (ADC/HM) — Work Roster
+X-WR-CALNAME:Riley Lt-7, Christopher (ADC/HM/LFTI) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-12-17
-X-ROSTER-THROUGH:2027-12-19
+X-ROSTER-THROUGH:2027-12-20
 BEGIN:VEVENT
 SUMMARY:🟩 SINE · Station 36 Assignment · LT-S36
 DTSTART:20261219T123000Z
@@ -2605,6 +2605,27 @@ DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
  r (EO/TO)\nDay Lt-7\, Robert (PM)\nDouglass 7\, Matthew (EO/PM/TO)\nFogart
  y 4\, Christopher (FTOPM/PM)
 LAST-MODIFIED:20261218T094502Z
+LOCATION:Station 36 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station 36 Assignment · LT-S36
+DTSTART:20271220T123000Z
+DTEND:20271221T123000Z
+DTSTAMP:20261220T094444Z
+UID:9af823ca-20d1-50bd-88dc-9716b2c14e7c@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
+  2027-12-20\nUnit: Station 36 Assignment\nShift: C shift\nPosition: LT-S36
+ \nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff a
+ t Station 36:\nBrown 4\, Craig (AL/EO/FTOPM/HM/PM)\nCrabbe 12\, Christophe
+ r (EO/TO)\nDay Lt-7\, Robert (PM)\nDouglass 7\, Matthew (EO/PM/TO)
+LAST-MODIFIED:20261220T094444Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
