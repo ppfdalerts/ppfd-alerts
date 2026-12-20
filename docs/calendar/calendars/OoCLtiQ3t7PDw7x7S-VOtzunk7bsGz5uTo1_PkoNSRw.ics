@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Figari 2, Christopher — Work Roster
+X-WR-CALNAME:Figari 2, Christopher (PROBY) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-12-17
@@ -189,20 +189,24 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEW · E36
 DTSTART:20261225T123000Z
 DTEND:20261226T123000Z
-DTSTAMP:20261219T210208Z
+DTSTAMP:20261220T120201Z
 UID:2c20b472-9d27-5219-a179-3fdf5858bd83@telestaff-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Figari 2\, Christopher (PROBY)\nRoster date: 2026-12
  -25\nUnit: E36\nShift: C shift\nPosition: \nWork code: DEW\nCode descripti
- on: FD Duty Exchange - Working DEW\nRequest status: Pending approval
-LAST-MODIFIED:20261219T210208Z
+ on: FD Duty Exchange - Working DEW\n\nOther staff at Station 36:\nCampbell
+  4\, Jonathan (DP/EO/HM/PM/SWAT) — E36\nDay Lt-7\, Robert (PM) — E36\n
+ Langley 2\, Rebekah (PROBY) — E36\nBayes Lt-7\, Wesley (ADC/LR/PM/TRT) 
+ — LR36\nDudley 12\, Richard (AL/EO) — S36\nFogarty 4\, Christopher (FT
+ OPM/PM) — S36\nRiley Lt-7\, Christopher (ADC/HM/LFTI) — S36
+LAST-MODIFIED:20261220T120201Z
 LOCATION:E36
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFF00
-X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
+X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · R33 · FD Firefighter
