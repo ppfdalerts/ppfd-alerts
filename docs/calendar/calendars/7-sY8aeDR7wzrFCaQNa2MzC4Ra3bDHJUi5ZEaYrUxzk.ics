@@ -6,7 +6,7 @@ X-WR-CALNAME:Lombardo 12, Aaron (DP/EO/HM/TO) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-12-22
-X-ROSTER-THROUGH:2027-12-20
+X-ROSTER-THROUGH:2027-12-25
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · T33 · Truck Operator
 DTSTART:20261223T123000Z
@@ -360,23 +360,22 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
+SUMMARY:⬜ FDRD · T33 · Truck Operator
 DTSTART:20270131T123000Z
 DTEND:20270201T123000Z
-DTSTAMP:20261120T094508Z
+DTSTAMP:20261225T094413Z
 UID:e4f81da4-3716-5b30-a60a-62abeae940a2@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Lombardo 12\, Aaron (DP/EO/HM/TO)\nRoster date: 2027
- -01-31\nUnit: Station33 Assignment\nShift: A shift\nPosition: 33-FF 1\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 33:\nChapman Lt-5\, Stephen (ALR36/HM/LFTI/PM)\nDawson 4\, Jake (DP/F
- TOPM/HM/PM/SWAT)\nFigari 2\, Christopher (PROBY)\nHuertas Lt-7\, Kenneth (
- ADC/LFTI/LR/PM)\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT)\nSchlattere
- r 4\, Kyle (PM)\nZentz 2\, Jordyn (.PROV/PM/PROBY)
-LAST-MODIFIED:20261120T094508Z
-LOCATION:Station33 Assignment
+ -01-31\nUnit: T33\nShift: A shift\nPosition: Truck Operator\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\n
+ Dawson 4\, Jake (DP/FTOPM/HM/PM/SWAT) — R33\nZentz 2\, Jordyn (.PROV/PM/
+ PROBY) — R33\nChapman Lt-5\, Stephen (ALR36/HM/LFTI/PM) — T33\nMcGinni
+ s 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) — T33
+LAST-MODIFIED:20261225T094413Z
+LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -558,21 +557,43 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
+SUMMARY:🟥 TRNGHM · Station33 Assignment · 33-FF 1
 DTSTART:20270224T123000Z
-DTEND:20270225T123000Z
-DTSTAMP:20261120T094508Z
+DTEND:20270224T223000Z
+DTSTAMP:20261225T094413Z
 UID:88c0a628-d7ba-5085-ad74-644a98c63898@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
+CATEGORIES:TRNGHM
+COLOR:maroon
+DESCRIPTION:Employee: Lombardo 12\, Aaron (DP/EO/HM/TO)\nRoster date: 2027
+ -02-24\nUnit: Station33 Assignment\nShift: A shift\nPosition: 33-FF 1\nWor
+ k code: TRNGHM\nCode description: FD Training - HAZMAT TRNGHM\n\nOther sta
+ ff at Station 33:\nDawson 4\, Jake (DP/FTOPM/HM/PM/SWAT)\nFigari 2\, Chris
+ topher (PROBY)\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT)\nSchlatterer
+  4\, Kyle (PM)\nZentz 2\, Jordyn (.PROV/PM/PROBY)
+LAST-MODIFIED:20261225T094413Z
+LOCATION:Station33 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#7F0000
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station33 Assignment
+DTSTART:20270224T223000Z
+DTEND:20270225T123000Z
+DTSTAMP:20261225T094413Z
+UID:b2f9f960-1251-5c61-b1d9-6fb2b4e3038a@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Lombardo 12\, Aaron (DP/EO/HM/TO)\nRoster date: 2027
- -02-24\nUnit: Station33 Assignment\nShift: A shift\nPosition: 33-FF 1\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 33:\nDawson 4\, Jake (DP/FTOPM/HM/PM/SWAT)\nFigari 2\, Christopher (P
- ROBY)\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT)\nSchlatterer 4\, Kyle
-  (PM)\nZentz 2\, Jordyn (.PROV/PM/PROBY)
-LAST-MODIFIED:20261120T094508Z
+ -02-24\nUnit: Station33 Assignment\nShift: A shift\nPosition: \nWork code:
+  FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33
+ :\nDawson 4\, Jake (DP/FTOPM/HM/PM/SWAT)\nFigari 2\, Christopher (PROBY)\n
+ McGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT)\nSchlatterer 4\, Kyle (PM)\n
+ Zentz 2\, Jordyn (.PROV/PM/PROBY)
+LAST-MODIFIED:20261225T094413Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -3033,6 +3054,47 @@ LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
+DTSTART:20271221T123000Z
+DTEND:20271222T123000Z
+DTSTAMP:20261225T094413Z
+UID:4a5be098-053a-5fb5-9a95-21d02f2ae584@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Lombardo 12\, Aaron (DP/EO/HM/TO)\nRoster date: 2027
+ -12-21\nUnit: Station33 Assignment\nShift: A shift\nPosition: 33-FF 1\nWor
+ k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
+ tion 33:\nChapman Lt-5\, Stephen (ALR36/HM/LFTI/PM)\nDawson 4\, Jake (DP/F
+ TOPM/HM/PM/SWAT)\nFigari 2\, Christopher\nHuertas Lt-7\, Kenneth (ADC/LFTI
+ /LR/PM)\nSchlatterer 4\, Kyle (PM)\nZentz 2\, Jordyn (PM)
+LAST-MODIFIED:20261225T094413Z
+LOCATION:Station33 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟪 NS · Station33 Assignment · 33-FF 1
+DTSTART:20271224T123000Z
+DTEND:20271225T123000Z
+DTSTAMP:20261225T094413Z
+UID:55fe30a9-3e27-56a0-a0b8-137cb639661f@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.NS
+COLOR:darkviolet
+DESCRIPTION:Employee: Lombardo 12\, Aaron (DP/EO/HM/TO)\nRoster date: 2027
+ -12-24\nUnit: Station33 Assignment\nShift: A shift\nPosition: 33-FF 1\nWor
+ k code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261225T094413Z
+LOCATION:Station33 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 END:VCALENDAR
