@@ -2,47 +2,47 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Riley Lt-7, Christopher (ADC/HM) — Work Roster
+X-WR-CALNAME:Riley Lt-7, Christopher (ADC/HM/LFTI) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
 BEGIN:VEVENT
-SUMMARY:🟩 SINE · Station 36 Assignment · LT-S36
-DTSTART:20261219T123000Z
-DTEND:20261220T123000Z
-DTSTAMP:20261219T010217Z
-UID:02b9999c-2f11-55e2-84d6-4e7f90e506b2@telestaff-calendar-sync
-SEQUENCE:14
-CATEGORIES:.SINE
-COLOR:chartreuse
+SUMMARY:⬜ FDRD · S36 · Lieutenant
+DTSTART:20261222T123000Z
+DTEND:20261223T123000Z
+DTSTAMP:20261225T031151Z
+UID:12819023-58f4-5c0b-b588-2ba3ca980c2d@telestaff-calendar-sync
+SEQUENCE:8
+CATEGORIES:FDRD
+COLOR:white
 DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
-  2026-12-19\nUnit: Station 36 Assignment\nShift: C shift\nPosition: LT-S36
- \nWork code: .SINE\nCode description: FD Sick Union/Non Exempt SINE
-LAST-MODIFIED:20261219T010217Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#7FFF00
+  2026-12-22\nUnit: S36\nShift: C shift\nPosition: Lieutenant\nWork code: F
+ DRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
+LOCATION:S36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · S36 · Lieutenant
 DTSTART:20261222T123000Z
 DTEND:20261223T123000Z
-DTSTAMP:20261216T180152Z
-UID:12819023-58f4-5c0b-b588-2ba3ca980c2d@telestaff-calendar-sync
-SEQUENCE:7
+DTSTAMP:20261225T031151Z
+UID:caae3c69-9032-5a4b-9e6b-4a4b4ab8ba13@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
-  2026-12-22\nUnit: S36\nShift: C shift\nPosition: Lieutenant\nWork code: F
- DRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:
- \nBrown 4\, Craig (AL/EO/FTOPM/HM/PM) — E36\nDay Lt-7\, Robert (PM) — 
- E36\nDouglass 7\, Matthew (EO/PM/TO) — E36\nCoats Lt-5\, Tyler (ADC/ALR3
- 6/PM/SWAT/TRT) — LR36\nCrabbe 12\, Christopher (EO/TO) — S36\nFogarty 
- 4\, Christopher (FTOPM/PM) — S36
-LAST-MODIFIED:20261216T180152Z
+  2026-12-22\nUnit: S36\nShift: C shift 12/22/2026\nPosition: Lieutenant\nW
+ ork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at S
+ tation 36:\nBrown 4\, Craig (AL/EO/FTOPM/HM/PM) — E36\nDay Lt-7\, Robert
+  (PM) — E36\nDouglass 7\, Matthew (EO/PM/TO) — E36\nCoats Lt-5\, Tyler
+  (ADC/ALR36/PM/SWAT/TRT) — LR36\nCrabbe 12\, Christopher (EO/TO) — S36
+ \nFogarty 4\, Christopher (FTOPM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -50,22 +50,68 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🩷 OTV2 · S36
+DTSTART:20261223T163000Z
+DTEND:20261224T123000Z
+DTSTAMP:20261225T031151Z
+UID:5ef83698-d8f9-555d-b626-2cf1ef1aa596@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTV2
+COLOR:deeppink
+DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
+  2026-12-23\nUnit: S36\nShift: A shift\nPosition: \nWork code: +OTV2\nCode
+  description: FD OT - Staffing - Voluntary2 OTV2\n\nOther staff at Station
+  36:\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) — E36\nSwiger 12\, D
+ aniel (EO/TO) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHuertas L
+ t-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nRieke 4\, Courtney (PM) — S36\n
+ Salas 4\, Joshua (EO/FTOPM/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:S36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬛ OTF4V2 · S36 · Lieutenant
+DTSTART:20261223T123000Z
+DTEND:20261223T163000Z
+DTSTAMP:20261225T031151Z
+UID:82d80f6a-0f2a-5bd2-a100-3e12bdc13034@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTF4V2
+COLOR:black
+DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
+  2026-12-23\nUnit: S36\nShift: A shift\nPosition: Lieutenant\nWork code: +
+ OTF4V2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2
+ \n\nOther staff at Station 36:\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SW
+ AT) — E36\nSwiger 12\, Daniel (EO/TO) — E36\nTwardowski 12\, Derek (EO
+ /PM/TO) — E36\nHuertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nRieke 4
+ \, Courtney (PM) — S36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:S36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#000000
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⬜ FDRD · S36 · Lieutenant
 DTSTART:20261225T123000Z
 DTEND:20261226T123000Z
-DTSTAMP:20261220T120201Z
+DTSTAMP:20261225T031151Z
 UID:210647f0-efb0-52bc-a76d-9886f37581c8@telestaff-calendar-sync
-SEQUENCE:10
+SEQUENCE:11
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Riley Lt-7\, Christopher (ADC/HM/LFTI)\nRoster date:
   2026-12-25\nUnit: S36\nShift: C shift\nPosition: Lieutenant\nWork code: F
  DRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:
  \nCampbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — E36\nDay Lt-7\, Robert (PM)
-  — E36\nFigari 2\, Christopher (PROBY) — E36\nLangley 2\, Rebekah (PRO
- BY) — E36\nBayes Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDudley 12\, Ric
- hard (AL/EO) — S36\nFogarty 4\, Christopher (FTOPM/PM) — S36
-LAST-MODIFIED:20261220T120201Z
+  — E36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — E36\nBayes Lt-7\, Wesley (
+ ADC/LR/PM/TRT) — LR36\nDudley 12\, Richard (AL/EO) — S36\nFogarty 4\, 
+ Christopher (FTOPM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE

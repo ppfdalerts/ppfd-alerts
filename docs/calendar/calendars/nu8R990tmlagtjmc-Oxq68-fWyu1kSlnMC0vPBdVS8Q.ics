@@ -2,47 +2,30 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Nichols 7, Robert (AL/EO/TO) — Work Roster
+X-WR-CALNAME:Nichols 7, Robert (EO/TO) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
-BEGIN:VEVENT
-SUMMARY:🟪 NS · Station 36 Assignment · E36-FF 2
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261117T033632Z
-UID:8fc4eedb-e11e-5c8d-b546-021f96312a0f@telestaff-calendar-sync
-SEQUENCE:4
-CATEGORIES:.NS
-COLOR:darkviolet
-DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
- 18\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
- code: .NS\nCode description: FD N/S Day NS
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#5F00BF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261215T193219Z
-UID:6e830bf9-0eac-5d98-ada8-5fe57e23dc94@telestaff-calendar-sync
-SEQUENCE:7
+DTSTAMP:20261225T031151Z
+UID:13d38f59-1b98-5da1-83cb-a7f3d6c87b91@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
- 21\nUnit: E36\nShift: B shift\nPosition: Lieutenant\nWork code: FDRD\nCode
-  description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nPavao 4
- \, Ryan (PM/SWAT) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nDa
- vies Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nDudley 12\, Richard 
- (AL/EO) — S36\nHuffman Lt-5\, Christopher (SWAT) — S36\nMurphy 8\, Pat
- rick (AL/ALR36/EO/FTOPM/PM) — S36
-LAST-MODIFIED:20261215T193219Z
+ 21\nUnit: E36\nShift: B shift 12/21/2026\nPosition: Lieutenant\nWork code:
+  FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36
+ :\nPavao 4\, Ryan (PM/SWAT) — E36\nRichardson 12\, David (DP/EO/HM/TO) 
+ — E36\nDavies Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36 (12/21 19:
+ 30 EST – 12/22 07:30 EST)\nPickett 12\, Jason (AL/ALR36/EO/FTOPM/HM/PM/T
+ O) — LR36 (12/21 07:30 EST – 12/21 19:30 EST)\nDudley 12\, Richard (AL
+ /EO) — S36\nHuffman Lt-5\, Christopher (SWAT) — S36\nMurphy 8\, Patric
+ k (AL/ALR36/EO/FTOPM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -50,22 +33,77 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E36 · Lieutenant
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:6e830bf9-0eac-5d98-ada8-5fe57e23dc94@telestaff-calendar-sync
+SEQUENCE:8
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
+ 21\nUnit: E36\nShift: B shift\nPosition: Lieutenant\nWork code: FDRD\nCode
+  description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟦 A36
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:e8349e7a-7e33-531c-bb01-085d80dc59b4@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^A36
+COLOR:lightblue
+DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
+ 21\nShift: B shift 12/21/2026\nPosition: \nWork code: ^A36\nCode descripti
+ on: FD Acting Lt. Pay - 36 A36
+LAST-MODIFIED:20261225T031151Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#AAD4FF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟦 A36
+DTSTART:20261224T123000Z
+DTEND:20261225T123000Z
+DTSTAMP:20261225T031151Z
+UID:14507a3e-d8b9-5ea2-b25c-3968db035bc9@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^A36
+COLOR:lightblue
+DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
+ 24\nShift: B shift\nPosition: \nWork code: ^A36\nCode description: FD Acti
+ ng Lt. Pay - 36 A36
+LAST-MODIFIED:20261225T031151Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#AAD4FF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⬜ FDRD · S36 · Lieutenant
 DTSTART:20261224T123000Z
 DTEND:20261225T123000Z
-DTSTAMP:20261218T120208Z
+DTSTAMP:20261225T031151Z
 UID:a55ada12-48a7-5e0c-8fed-384356acd923@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
  24\nUnit: S36\nShift: B shift\nPosition: Lieutenant\nWork code: FDRD\nCode
-  description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nHoughtal
- ing 4\, Kent (EO/PM/TRT) — E36\nHuestis Lt-4\, Michael (ADC/LFTI) — E3
- 6\nRichardson 12\, David (DP/EO/HM/TO) — E36\nBrooke Lt-7\, Timothy (ADC
- /ALR36/HM/PM) — LR36\nCarr 12\, Ryan (EO/PM/TO) — S36\nDudley 12\, Ric
- hard (AL/EO) — S36
-LAST-MODIFIED:20261218T120208Z
+  description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nCarr 12
+ \, Ryan (EO/PM/TO) — E36\nHuestis Lt-4\, Michael (ADC/LFTI) — E36\nRic
+ hardson 12\, David (DP/EO/HM/TO) — E36\nNestor Lt-5\, Jared (ALR36/LFTI/
+ PM/SWAT/TRT) — LR36\nDudley 12\, Richard (AL/EO) — S36\nPavao 4\, Ryan
+  (PM/SWAT) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -91,44 +129,46 @@ X-ROSTER-COLOR:#666666
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
+SUMMARY:⬜ FDRD · S36 · Lieutenant
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261213T130200Z
+DTSTAMP:20261225T031151Z
 UID:e84aef88-2fd9-5dbe-bc81-4f893475087d@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
- 27\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nMu
- rphy 4\, Sean (FTOPM/PM)\nRichardson 12\, David (DP/EO/HM/TO)\nRieke 4\, C
- ourtney (PM)
-LAST-MODIFIED:20261213T130200Z
-LOCATION:Station 36 Assignment
+ 27\nUnit: S36\nShift: B shift\nPosition: Lieutenant\nWork code: FDRD\nCode
+  description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nPavao 4
+ \, Ryan (PM/SWAT) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nSc
+ hultz 12\, Daniel (AL/EO/HM/TRT) — E36\nBrooke Lt-7\, Timothy (ADC/ALR36
+ /HM/PM) — LR36\nRieke 4\, Courtney (PM) — S36\nSwiger 12\, Daniel (EO/
+ TO) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
+SUMMARY:⬜ FDRD · S36 · Engine Operator
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:b5f00b69-0992-57f5-9e6c-8020183700ee@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2026-12-
- 30\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nHu
- ffman Lt-5\, Christopher (SWAT)\nMurphy 4\, Sean (FTOPM/PM)\nRichardson 12
- \, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
+ 30\nUnit: S36\nShift: B shift\nPosition: Engine Operator\nWork code: FDRD
+ \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nHu
+ estis Lt-4\, Michael (ADC/LFTI) — E36\nMurphy 4\, Sean (FTOPM/PM) — E3
+ 6\nRichardson 12\, David (DP/EO/HM/TO) — E36\nDavies Lt-7\, Brian (ADC/L
+ FTI/LR/PM/SWAT/TRT) — LR36\nBrown 4\, Craig (AL/EO/FTOPM/HM/PM) — S36
+ \nHuffman Lt-5\, Christopher (SWAT) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -138,18 +178,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
 DTSTART:20270102T123000Z
 DTEND:20270103T123000Z
-DTSTAMP:20261219T123208Z
+DTSTAMP:20261225T031151Z
 UID:d0052288-9280-5f81-929d-2557a38d856d@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
  02\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
  code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
  on 36:\nDudley 12\, Richard (AL/EO)\nHuffman Lt-5\, Christopher (SWAT)\nMu
- rphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoger
- s Lt-2\, Bradley
-LAST-MODIFIED:20261219T123208Z
+ rphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRicha
+ rdson 12\, David (DP/EO/HM/TO)\nRogers Lt-2\, Bradley
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -180,32 +220,12 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🩷 VAS · Station 36 Assignment
-DTSTART:20270108T123000Z
-DTEND:20270109T123000Z
-DTSTAMP:20261117T033632Z
-UID:9eb49de1-d3af-569f-9ae7-78e43c5aabe3@telestaff-calendar-sync
-SEQUENCE:4
-CATEGORIES:.VAS
-COLOR:deeppink
-DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
- 08\nUnit: Station 36 Assignment\nShift: B shift\nPosition: \nWork code: .V
- AS\nCode description: FD Vacation - Union - Scheduled VAS\nRequest status:
-  Pending approval
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FF0083
-X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
 DTSTART:20270108T123000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261117T033632Z
-UID:e579de6d-096f-5c2b-aa3e-e1157f92d974@telestaff-calendar-sync
-SEQUENCE:4
+DTSTAMP:20261225T031151Z
+UID:9eb49de1-d3af-569f-9ae7-78e43c5aabe3@telestaff-calendar-sync
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
@@ -213,11 +233,29 @@ DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
  code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
  on 36:\nHuestis Lt-4\, Michael (ADC/LFTI)\nHuffman Lt-5\, Christopher (SWA
  T)\nMurphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)
- \nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
+DTSTART:20270108T123000Z
+DTEND:20270109T123000Z
+DTSTAMP:20261225T031151Z
+UID:e579de6d-096f-5c2b-aa3e-e1157f92d974@telestaff-calendar-sync
+SEQUENCE:5
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
+ 08\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
+ code: FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
+LOCATION:Station 36 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -247,9 +285,9 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
 DTSTART:20270114T123000Z
 DTEND:20270115T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:970125a7-1d5a-547c-93b7-e87772f46204@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
@@ -257,8 +295,8 @@ DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
  code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
  on 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nHu
  ffman Lt-5\, Christopher (SWAT)\nMurphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Pa
- trick (AL/ALR36/EO/FTOPM/PM)\nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+ trick (AL/ALR36/EO/FTOPM/PM)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -269,18 +307,17 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
 DTSTART:20270117T123000Z
 DTEND:20270118T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:f748b8d7-54ce-58d6-bdd0-25a8f81f7e4e@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
  17\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
  code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
  on 36:\nDudley 12\, Richard (AL/EO)\nHuffman Lt-5\, Christopher (SWAT)\nMu
- rphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRicha
- rdson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+ rphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -310,44 +347,40 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🩷 VAS · Station 36 Assignment
+SUMMARY:🩷 VAS · Station 36 Assignment · E36-FF 2
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:45696046-4a6a-5767-bbc1-814b7e82ab06@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:.VAS
 COLOR:deeppink
 DESCRIPTION:Employee: Nichols 7\, Robert (EO/TO)\nRoster date: 2027-01-23
- \nUnit: Station 36 Assignment\nShift: B shift\nPosition: \nWork code: .VAS
- \nCode description: FD Vacation - Union - Scheduled VAS\nRequest status: P
- ending approval
-LAST-MODIFIED:20261117T033632Z
+ \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork co
+ de: .VAS\nCode description: FD Vacation - Union - Scheduled VAS
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FF0083
-X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
+X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 2
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:77321643-edfc-5aad-a168-d0d4d849fca3@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Nichols 7\, Robert (AL/EO/TO)\nRoster date: 2027-01-
  23\nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 2\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nJa
- cobs Lt-3\, Joshua (ALR36/HM/PM)\nMurphy 4\, Sean (FTOPM/PM)\nMurphy 8\, P
- atrick (AL/ALR36/EO/FTOPM/PM)\nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+ code: FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT

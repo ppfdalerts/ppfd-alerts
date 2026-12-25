@@ -5,46 +5,63 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Hamm 3, Christina (.PROV/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · R33 · FD Firefighter
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261218T040207Z
-UID:abccd33e-fbc4-56e6-ada9-2fe290c723bc@telestaff-calendar-sync
-SEQUENCE:8
-CATEGORIES:FDRD
-COLOR:white
+SUMMARY:🟨 DEW · T33 · FD Firefighter
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:049be95c-8084-5ccd-91b0-48a85edd8553@telestaff-calendar-sync
+SEQUENCE:4
+CATEGORIES:DEW
+COLOR:yellow
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2026-12-
- 18\nUnit: R33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\n
- Code description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nVand
- erveer 4\, Tyler (FTOPM/PM) — R33\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM
- /PM) — T33\nOyer 12\, Matthew (EO/HM/TO) — T33\nSagan 11\, Christopher
-  (HM/PM) — T33
-LAST-MODIFIED:20261218T040207Z
-LOCATION:R33
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
+ 21\nUnit: T33\nShift: B shift\nPosition: FD Firefighter\nWork code: DEW\nC
+ ode description: FD Duty Exchange - Working DEW
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟪 NS · Station33 Assignment · 33-FF 7
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:33bba032-9b60-50a2-a1d8-f738101aeb4c@telestaff-calendar-sync
+SEQUENCE:5
+CATEGORIES:.NS
+COLOR:darkviolet
+DESCRIPTION:Employee: Hamm 3\, Christina (PPM)\nRoster date: 2026-12-21\nU
+ nit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork code: .
+ NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261225T031151Z
+LOCATION:Station33 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟨 DEW · T33 · FD Firefighter
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261217T173206Z
-UID:049be95c-8084-5ccd-91b0-48a85edd8553@telestaff-calendar-sync
-SEQUENCE:3
+DTSTAMP:20261225T031151Z
+UID:75c53e02-f3d6-5f62-9df3-947e04d9b722@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2026-12-
- 21\nUnit: T33\nShift: B shift\nPosition: FD Firefighter\nWork code: DEW\nC
- ode description: FD Duty Exchange - Working DEW\n\nOther staff at Station 
- 33:\nFigari 2\, Christopher (PROBY) — R33\nSagan 11\, Christopher (HM/PM
- ) — R33\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nOyer 12\, Matt
- hew (EO/HM/TO) — T33
-LAST-MODIFIED:20261217T173206Z
+ 21\nUnit: T33\nShift: B shift 12/21/2026\nPosition: FD Firefighter\nWork c
+ ode: DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther staff 
+ at Station 33:\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) (12/21 07:30
+  EST – 12/21 07:45 EST)\nSchlatterer 4\, Kyle (PM) (12/21 07:30 EST – 
+ 12/21 07:45 EST)\nFigari 2\, Christopher (PROBY) — R33\nSagan 11\, Chris
+ topher (HM/PM) — R33\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nO
+ yer 12\, Matthew (EO/HM/TO) — T33
+LAST-MODIFIED:20261225T031151Z
 LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -54,15 +71,15 @@ BEGIN:VEVENT
 SUMMARY:🟪 NS · Station33 Assignment · 33-FF 7
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261117T033632Z
-UID:33bba032-9b60-50a2-a1d8-f738101aeb4c@telestaff-calendar-sync
-SEQUENCE:4
+DTSTAMP:20261225T031151Z
+UID:de29e3ed-3034-5345-bb7f-29883d6e613b@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:.NS
 COLOR:darkviolet
 DESCRIPTION:Employee: Hamm 3\, Christina (PPM)\nRoster date: 2026-12-21\nU
- nit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork code: .
- NS\nCode description: FD N/S Day NS
-LAST-MODIFIED:20261117T033632Z
+ nit: Station33 Assignment\nShift: B shift 12/21/2026\nPosition: 33-FF 7\nW
+ ork code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -110,44 +127,44 @@ X-ROSTER-COLOR:#666666
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 7
+SUMMARY:⬜ FDRD · R33 · FD Firefighter
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261213T233204Z
+DTSTAMP:20261225T031151Z
 UID:10a0e3ba-fd76-530d-83e0-66a586c718cf@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2026-12-
- 27\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nKillian 2\, Landon (PROBY)
- \nOyer 12\, Matthew (EO/HM/TO)\nPavao 4\, Ryan (PM/SWAT)\nVanderveer 4\, T
- yler (FTOPM/PM)
-LAST-MODIFIED:20261213T233204Z
-LOCATION:Station33 Assignment
+ 27\nUnit: R33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\n
+ Code description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nSaga
+ n 11\, Christopher (HM/PM) — R33\nPickett 12\, Jason (AL/ALR36/EO/FTOPM/
+ HM/PM/TO) — T33\nTeramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT) — T
+ 33\nVanderveer 4\, Tyler (FTOPM/PM) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:R33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 7
+SUMMARY:⬜ FDRD · T33 · FD Firefighter
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261206T153209Z
+DTSTAMP:20261225T031151Z
 UID:99c57a37-0f7d-5d06-8e33-5b3a3b8f9317@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2026-12-
- 30\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LF
- TI/LR/PM/SWAT/TRT)\nKillian 2\, Landon (PROBY)\nOyer 12\, Matthew (EO/HM/T
- O)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, Christopher (HM/PM)
-LAST-MODIFIED:20261206T153209Z
-LOCATION:Station33 Assignment
+ 30\nUnit: T33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\n
+ Code description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nKill
+ ian 2\, Landon (PROBY) — R33\nSagan 11\, Christopher (HM/PM) — R33\nBr
+ ooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nOyer 12\, Matthew (EO/HM/TO
+ ) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -391,43 +408,39 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 7
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:81b88701-7cf7-54ad-9b91-d4570f9beed7@telestaff-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2027-01-
  23\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nKillian 2\, Landon (PROBY)
- \nOyer 12\, Matthew (EO/HM/TO)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, Chris
- topher (HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
-LAST-MODIFIED:20261117T033632Z
+ de: FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station33 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🟨 DEO · Station33 Assignment
+SUMMARY:🟨 DEO · Station33 Assignment · 33-FF 7
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:e6dde284-9b80-5088-9cac-74289f1bd56c@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:.DEO
 COLOR:yellow
 DESCRIPTION:Employee: Hamm 3\, Christina (.PROV/PM)\nRoster date: 2027-01-
- 23\nUnit: Station33 Assignment\nShift: B shift\nPosition: \nWork code: .DE
- O\nCode description: FD Duty Exchange - Off DEO\nRequest status: Pending a
- pproval
-LAST-MODIFIED:20261117T033632Z
+ 23\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 7\nWork co
+ de: .DEO\nCode description: FD Duty Exchange - Off DEO
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station33 Assignment
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFF00
-X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
+X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 7

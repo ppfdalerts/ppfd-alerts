@@ -5,21 +5,21 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Oyer 12, Matthew (EO/HM/TO) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
 BEGIN:VEVENT
 SUMMARY:🩷 DT33
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261218T140206Z
-UID:b41f483e-f514-53b4-9f34-dc90a40af27d@telestaff-calendar-sync
-SEQUENCE:10
-CATEGORIES:DT33
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:2936aa9f-176d-5df8-a242-80c0048c110c@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^DT33
 COLOR:brown
-DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-1
- 8\nShift: B shift\nPosition: \nWork code: DT33\nCode description: FD Drive
- r's Pay - T33 DT33
-LAST-MODIFIED:20261218T140206Z
+DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-2
+ 1\nShift: B shift 12/21/2026\nPosition: \nWork code: ^DT33\nCode descripti
+ on: FD Driver's Pay - T33 DT33
+LAST-MODIFIED:20261225T031151Z
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#7F003F
@@ -27,20 +27,22 @@ X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · T33 · Truck Operator
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261218T130207Z
-UID:d25dbc4e-cc5e-5f61-b969-6b922eb019db@telestaff-calendar-sync
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:7fcfbc8f-86f3-5167-9380-95150a24fd1b@telestaff-calendar-sync
 SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
-DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-1
- 8\nUnit: T33\nShift: B shift\nPosition: Truck Operator\nWork code: FDRD\nC
- ode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nHamm 
- 3\, Christina (.PROV/PM) — R33\nVanderveer 4\, Tyler (FTOPM/PM) — R33
- \nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM) — T33\nSagan 11\, Christophe
- r (HM/PM) — T33
-LAST-MODIFIED:20261218T130207Z
+DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-2
+ 1\nUnit: T33\nShift: B shift 12/21/2026\nPosition: Truck Operator\nWork co
+ de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
+  33:\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) (12/21 07:30 EST – 1
+ 2/21 07:45 EST)\nSchlatterer 4\, Kyle (PM) (12/21 07:30 EST – 12/21 07:4
+ 5 EST)\nFigari 2\, Christopher (PROBY) — R33\nSagan 11\, Christopher (HM
+ /PM) — R33\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nHamm 3\, Ch
+ ristina (.PROV/PM) — T33
+LAST-MODIFIED:20261225T031151Z
 LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -51,21 +53,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · T33 · Truck Operator
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261217T173206Z
+DTSTAMP:20261225T031151Z
 UID:b6e863d2-0453-5c79-848d-98745ce3d470@telestaff-calendar-sync
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-2
  1\nUnit: T33\nShift: B shift\nPosition: Truck Operator\nWork code: FDRD\nC
- ode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nFigar
- i 2\, Christopher (PROBY) — R33\nSagan 11\, Christopher (HM/PM) — R33
- \nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nHamm 3\, Christina (.PR
- OV/PM) — T33
-LAST-MODIFIED:20261217T173206Z
+ ode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
 LOCATION:T33
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -85,6 +84,24 @@ LAST-MODIFIED:20261217T143205Z
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#666666
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 DT33
+DTSTART:20261224T123000Z
+DTEND:20261225T123000Z
+DTSTAMP:20261225T031151Z
+UID:5645acc0-e43b-5368-96e8-0146382ed2ab@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^DT33
+COLOR:brown
+DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-2
+ 4\nShift: B shift\nPosition: \nWork code: ^DT33\nCode description: FD Driv
+ er's Pay - T33 DT33
+LAST-MODIFIED:20261225T031151Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#7F003F
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
@@ -110,44 +127,41 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
+SUMMARY:🟨 DEO · Station33 Assignment · 33-FF 1
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261213T233204Z
+DTSTAMP:20261225T031151Z
 UID:3ee82056-dea4-5a34-803d-159a8985f437@telestaff-calendar-sync
-SEQUENCE:6
-CATEGORIES:FDRD
-COLOR:white
+SEQUENCE:7
+CATEGORIES:.DEO
+COLOR:yellow
 DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-2
  7\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 1\nWork cod
- e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
- 33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nHamm 3\, Christina (.PROV/PM
- )\nKillian 2\, Landon (PROBY)\nPavao 4\, Ryan (PM/SWAT)\nVanderveer 4\, Ty
- ler (FTOPM/PM)
-LAST-MODIFIED:20261213T233204Z
+ e: .DEO\nCode description: FD Duty Exchange - Off DEO
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-COLOR:#FFFF00
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
+SUMMARY:⬜ FDRD · T33 · Truck Operator
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261206T153209Z
+DTSTAMP:20261225T031151Z
 UID:89457412-52dc-5a65-acdc-15f94b8e8f6c@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2026-12-3
- 0\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 1\nWork cod
- e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
- 33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LFT
- I/LR/PM/SWAT/TRT)\nHamm 3\, Christina (.PROV/PM)\nKillian 2\, Landon (PROB
- Y)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, Christopher (HM/PM)
-LAST-MODIFIED:20261206T153209Z
-LOCATION:Station33 Assignment
+ 0\nUnit: T33\nShift: B shift\nPosition: Truck Operator\nWork code: FDRD\nC
+ ode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nKilli
+ an 2\, Landon (PROBY) — R33\nSagan 11\, Christopher (HM/PM) — R33\nBro
+ oke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nHamm 3\, Christina (.PROV/PM
+ ) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -171,6 +185,25 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEW · Station 35 Assignment
+DTSTART:20270102T123000Z
+DTEND:20270103T123000Z
+DTSTAMP:20261225T031151Z
+UID:c97d0286-383d-56ff-98bd-a92d7d309474@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:DEW
+COLOR:yellow
+DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2027-01-0
+ 2\nUnit: Station 35 Assignment\nShift: B shift\nPosition: \nWork code: DEW
+ \nCode description: FD Duty Exchange - Working DEW\n\nOther staff at Stati
+ on 35:\nFortenbery\, Michael
+LAST-MODIFIED:20261225T031151Z
+LOCATION:Station 35 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFF00
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · T33 · Truck Operator
@@ -311,18 +344,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 1
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:ba1968a3-0a3b-5f13-bd6c-7bdf3bc58d43@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Oyer 12\, Matthew (EO/HM/TO)\nRoster date: 2027-01-2
  3\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 1\nWork cod
  e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
- 33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nHamm 3\, Christina (.PROV/PM
- )\nKillian 2\, Landon (PROBY)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, Christ
- opher (HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
-LAST-MODIFIED:20261117T033632Z
+ 33:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nChagoya 4\, Celsojulian (PM)
+ \nKillian 2\, Landon (PROBY)\nSagan 11\, Christopher (HM/PM)\nStephens 3\,
+  Mark (.PROV/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE

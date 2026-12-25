@@ -5,45 +5,84 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Fazekas Lt-7, Brian (ALR36/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
 BEGIN:VEVENT
-SUMMARY:🟪 NS · Station 36 Assignment · LT-E36
-DTSTART:20261217T123000Z
-DTEND:20261218T123000Z
-DTSTAMP:20261117T033632Z
-UID:0266f932-147a-5683-a203-2805a66a34f8@telestaff-calendar-sync
-SEQUENCE:4
-CATEGORIES:.NS
-COLOR:darkviolet
+SUMMARY:⬜ FDOTSM
+DTSTART:20261222T123000Z
+DTEND:20261222T124500Z
+DTSTAMP:20261225T031151Z
+UID:5f24316f-9461-5395-9f5f-286dd5f58fef@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDOTSM
+COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2026-1
- 2-17\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: .NS\nCode description: FD N/S Day NS
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
+ 2-22\nShift: C shift 12/22/2026\nPosition: \nWork code: FDOTSM\nCode descr
+ iption: FD OT - Station Move FDOTSM
+LAST-MODIFIED:20261225T031151Z
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-X-ROSTER-COLOR:#5F00BF
+X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · E36 · Lieutenant
-DTSTART:20261220T123000Z
-DTEND:20261221T123000Z
-DTSTAMP:20261220T040200Z
-UID:1a17cf7e-9c56-5df7-bec4-3fd9b2ed290d@telestaff-calendar-sync
-SEQUENCE:9
-CATEGORIES:FDRD
+SUMMARY:⬛ OTF4V2 · T33 · Lieutenant
+DTSTART:20261222T123000Z
+DTEND:20261222T163000Z
+DTSTAMP:20261225T031151Z
+UID:a6274d2e-f143-5348-b3ef-1e1e1c658b03@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTF4V2
+COLOR:black
+DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2026-1
+ 2-22\nUnit: T33\nShift: C shift 12/22/2026\nPosition: Lieutenant\nWork cod
+ e: +OTF4V2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF
+ 4V2\n\nOther staff at Station 33:\nPavao 4\, Ryan (PM/SWAT) (12/22 07:30 E
+ ST – 12/22 07:45 EST)\nCampbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — R33
+ \nRehse 3\, Sean (HM) — R33\nClayton 11\, Christian (AL/ALR36/DP/EO/FTOP
+ M/HM/PM/TO) — T33\nJames\, Christian (.PROV/.R No Driv/PROBY) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#000000
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 OTV2 · T33
+DTSTART:20261222T163000Z
+DTEND:20261223T003000Z
+DTSTAMP:20261225T031151Z
+UID:adce9e7a-3337-545d-8dca-f36655020602@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTV2
+COLOR:deeppink
+DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2026-1
+ 2-22\nUnit: T33\nShift: C shift 12/22/2026\nPosition: \nWork code: +OTV2\n
+ Code description: FD OT - Staffing - Voluntary2 OTV2\n\nOther staff at Sta
+ tion 33:\nCampbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — R33\nRehse 3\, Sean
+  (HM) — R33\nClayton 11\, Christian (AL/ALR36/DP/EO/FTOPM/HM/PM/TO) — 
+ T33\nJames\, Christian (.PROV/.R No Driv/PROBY) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDOTSM · {.FD Lieutenant}
+DTSTART:20261223T003000Z
+DTEND:20261223T004500Z
+DTSTAMP:20261225T031151Z
+UID:d80132d4-2d04-5084-8bba-56bd310ce232@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDOTSM
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2026-1
- 2-20\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
- de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nSchlat
- terer 4\, Kyle (PM) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHue
- rtas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nMello 8\, Elisa (EO/TRT) 
- — S36\nOrtiz 8\, Reuben (AL/FTOPM/PM/TRT) — S36\nSalas 4\, Joshua (EO/
- FTOPM/HM/PM) — S36
-LAST-MODIFIED:20261220T040200Z
-LOCATION:E36
+ 2-22\nShift: Shift 12/22/2026\nPosition: {.FD Lieutenant}\nWork code: FDOT
+ SM\nCode description: FD OT - Station Move FDOTSM
+LAST-MODIFIED:20261225T031151Z
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -91,19 +130,19 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20261226T123000Z
 DTEND:20261227T123000Z
-DTSTAMP:20261123T094435Z
+DTSTAMP:20261225T031151Z
 UID:3c351741-c049-5604-ad52-00e8b7fe7af7@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2026-1
  2-26\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
- de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nTwardo
- wski 12\, Derek (EO/PM/TO) — E36\nWhiteley\, Aden (.PROV/.R No Driv/PROB
- Y) — E36\nHuertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, Jam
- es (AL/EO/TO/TRT) — S36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — S36\nZent
- z 2\, Jordyn (.PROV/PM/PROBY) — S36
-LAST-MODIFIED:20261123T094435Z
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nMello 
+ 8\, Elisa (EO/TRT) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHuer
+ tas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nCinko 4\, Zachery (FTOPM/PM)
+  — S36\nDean 8\, James (AL/EO/TO/TRT) — S36\nSalas 4\, Joshua (EO/FTOP
+ M/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -136,19 +175,19 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20270101T123000Z
 DTEND:20270102T123000Z
-DTSTAMP:20261219T213214Z
+DTSTAMP:20261225T031151Z
 UID:b6faf2a5-5959-55e0-97d2-738d735b5769@telestaff-calendar-sync
-SEQUENCE:10
+SEQUENCE:11
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
  1-01\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
  de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nDudley
-  12\, Richard (AL/EO)\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHuertas L
- t-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO/TRT) —
-  S36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — S36\nZentz 2\, Jordyn (.PROV/P
- M/PROBY) — S36
-LAST-MODIFIED:20261219T213214Z
+  12\, Richard (AL/EO) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nH
+ uertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO/
+ TRT) — S36\nKatsiyiannis 4\, Joseph (PM) — S36\nSalas 4\, Joshua (EO/F
+ TOPM/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -179,43 +218,46 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
+SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20270107T123000Z
 DTEND:20270108T123000Z
-DTSTAMP:20261120T094508Z
+DTSTAMP:20261225T031151Z
 UID:82a2cf4d-4914-5850-ba72-94459daa8bfd@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-07\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDean 8\, James (AL/EO/TO/TRT)\nIorio Lt-7\, Anthony (ADC/DP/HM/LFT
- I)\nSalas 4\, Joshua (EO/FTOPM/HM/PM)\nSwiger 12\, Daniel (EO/TO)
-LAST-MODIFIED:20261120T094508Z
-LOCATION:Station 36 Assignment
+ 1-07\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nKatsiy
+ iannis 4\, Joseph (PM) — E36\nSwiger 12\, Daniel (EO/TO) — E36\nHuerta
+ s Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO/TRT) 
+ — S36\nIorio Lt-7\, Anthony (ADC/DP/HM/LFTI) — S36\nSalas 4\, Joshua (
+ EO/FTOPM/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
+SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20270110T123000Z
 DTEND:20270111T123000Z
-DTSTAMP:20261124T094839Z
+DTSTAMP:20261225T031151Z
 UID:8f55c819-b76f-5fc1-a8b7-74e536b34a6c@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-10\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDean 8\, James (AL/EO/TO/TRT)\nIorio Lt-7\, Anthony (ADC/DP/HM/LFT
- I)\nSalas 4\, Joshua (EO/FTOPM/HM/PM)\nSwiger 12\, Daniel (EO/TO)\nTwardow
- ski 12\, Derek (EO/PM/TO)
-LAST-MODIFIED:20261124T094839Z
-LOCATION:Station 36 Assignment
+ 1-10\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nSwiger
+  12\, Daniel (EO/TO) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHu
+ ertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO/T
+ RT) — S36\nIorio Lt-7\, Anthony (ADC/DP/HM/LFTI) — S36\nSalas 4\, Josh
+ ua (EO/FTOPM/HM/PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -242,85 +284,92 @@ TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFF00
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
+SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20270113T123000Z
 DTEND:20270114T123000Z
-DTSTAMP:20261120T094508Z
+DTSTAMP:20261225T031151Z
 UID:9224e534-170a-506c-9c3b-2520c4336e22@telestaff-calendar-sync
-SEQUENCE:5
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-13\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nIorio Lt-7\, Anthony (ADC/DP/HM/LFTI)\nSalas 4\, Joshua (EO/FTOPM/
- HM/PM)\nSwiger 12\, Daniel (EO/TO)\nTwardowski 12\, Derek (EO/PM/TO)
-LAST-MODIFIED:20261120T094508Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
-DTSTART:20270116T123000Z
-DTEND:20270117T123000Z
-DTSTAMP:20261120T094508Z
-UID:72404b49-dbb8-52fd-89d4-0aa034d33e46@telestaff-calendar-sync
-SEQUENCE:5
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-16\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDean 8\, James (AL/EO/TO/TRT)\nIorio Lt-7\, Anthony (ADC/DP/HM/LFT
- I)\nTwardowski 12\, Derek (EO/PM/TO)
-LAST-MODIFIED:20261120T094508Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
-DTSTART:20270119T123000Z
-DTEND:20270120T123000Z
-DTSTAMP:20261124T094839Z
-UID:5266288d-8dc7-50eb-a2e0-43872f0fff2b@telestaff-calendar-sync
 SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-19\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDean 8\, James (AL/EO/TO/TRT)\nIorio Lt-7\, Anthony (ADC/DP/HM/LFT
- I)\nSalas 4\, Joshua (EO/FTOPM/HM/PM)\nSwiger 12\, Daniel (EO/TO)\nTwardow
- ski 12\, Derek (EO/PM/TO)
-LAST-MODIFIED:20261124T094839Z
-LOCATION:Station 36 Assignment
+ 1-13\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nFigari
+  2\, Christopher (PROBY) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36
+ \nHuertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nIorio Lt-7\, Anthony (
+ ADC/DP/HM/LFTI) — S36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — S36\nSwiger
+  12\, Daniel (EO/TO) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
-DTSTART:20270122T123000Z
-DTEND:20270123T123000Z
-DTSTAMP:20261120T094508Z
-UID:86611508-406c-5c90-82e9-79da01bbacaf@telestaff-calendar-sync
-SEQUENCE:5
+SUMMARY:⬜ FDRD · E36 · Lieutenant
+DTSTART:20270116T123000Z
+DTEND:20270117T123000Z
+DTSTAMP:20261225T031151Z
+UID:72404b49-dbb8-52fd-89d4-0aa034d33e46@telestaff-calendar-sync
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
- 1-22\nUnit: Station 36 Assignment\nShift: A shift\nPosition: LT-E36\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nDean 8\, James (AL/EO/TO/TRT)\nIorio Lt-7\, Anthony (ADC/DP/HM/LFT
- I)\nSwiger 12\, Daniel (EO/TO)\nTwardowski 12\, Derek (EO/PM/TO)
-LAST-MODIFIED:20261120T094508Z
-LOCATION:Station 36 Assignment
+ 1-16\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nMello 
+ 8\, Elisa (EO/TRT) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\nHuer
+ tas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO/TRT
+ ) — S36\nIorio Lt-7\, Anthony (ADC/DP/HM/LFTI) — S36\nKatsiyiannis 4\,
+  Joseph (PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E36 · Lieutenant
+DTSTART:20270119T123000Z
+DTEND:20270120T123000Z
+DTSTAMP:20261225T031151Z
+UID:5266288d-8dc7-50eb-a2e0-43872f0fff2b@telestaff-calendar-sync
+SEQUENCE:7
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
+ 1-19\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nFigari
+  2\, Christopher (PROBY) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36
+ \nChapman Lt-5\, Stephen (ALR36/HM/LFTI/PM) — LR36\nIorio Lt-7\, Anthony
+  (ADC/DP/HM/LFTI) — S36\nSalas 4\, Joshua (EO/FTOPM/HM/PM) — S36\nSwig
+ er 12\, Daniel (EO/TO) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E36 · Lieutenant
+DTSTART:20270122T123000Z
+DTEND:20270123T123000Z
+DTSTAMP:20261225T031151Z
+UID:86611508-406c-5c90-82e9-79da01bbacaf@telestaff-calendar-sync
+SEQUENCE:6
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Fazekas Lt-7\, Brian (ALR36/PM)\nRoster date: 2027-0
+ 1-22\nUnit: E36\nShift: A shift\nPosition: Lieutenant\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nKatsiy
+ iannis 4\, Joseph (PM) — E36\nTwardowski 12\, Derek (EO/PM/TO) — E36\n
+ Huertas Lt-7\, Kenneth (ADC/LFTI/LR/PM) — LR36\nDean 8\, James (AL/EO/TO
+ /TRT) — S36\nIorio Lt-7\, Anthony (ADC/DP/HM/LFTI) — S36\nSchlatterer 
+ 4\, Kyle (PM) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

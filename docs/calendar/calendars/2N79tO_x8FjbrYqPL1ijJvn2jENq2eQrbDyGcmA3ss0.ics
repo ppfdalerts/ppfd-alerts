@@ -5,35 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Murphy 4, Sean (FTOPM/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · E36 · Firefighter
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261219T010217Z
-UID:d19d096e-e018-58b3-a0ff-75bc6182738f@telestaff-calendar-sync
-SEQUENCE:8
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2026-12-18
- \nUnit: E36\nShift: B shift\nPosition: Firefighter\nWork code: FDRD\nCode 
- description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nDudley 12
- \, Richard (AL/EO) (12/18 07:30 EST – 12/18 10:15 EST)\nHuffman Lt-5\, C
- hristopher (SWAT) (12/18 07:30 EST – 12/18 10:15 EST)\nIorio Lt-7\, Anth
- ony (ADC/DP/HM/LFTI) (12/18 07:30 EST – 12/18 10:30 EST)\nHuestis Lt-4\,
-  Michael (ADC/LFTI) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\n
- Davies Lt-7\, Brian (ADC/LR/PM/SWAT/TRT) — LR36\nCarr 12\, Ryan (EO/PM/T
- O) — S36 (12/18 10:15 EST – 12/19 07:30 EST)\nDudley 12\, Richard (AL/
- EO) — S36 (12/18 10:15 EST – 12/19 07:30 EST)\nHuffman Lt-5\, Christop
- her (SWAT) — S36 (12/18 10:15 EST – 12/19 07:30 EST)
-LAST-MODIFIED:20261219T010217Z
-LOCATION:E36
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20261221T123000Z
@@ -57,15 +30,34 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEO · Station 36 Assignment · E36-FF 3
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261210T130152Z
+DTSTAMP:20261225T031151Z
 UID:78056e70-9414-5c78-9f58-a10d118392f9@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:.DEO
 COLOR:yellow
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2026-12-21
  \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 3\nWork co
  de: .DEO\nCode description: FD Duty Exchange - Off DEO
-LAST-MODIFIED:20261210T130152Z
+LAST-MODIFIED:20261225T031151Z
+LOCATION:Station 36 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEO · Station 36 Assignment · E36-FF 3
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:ddd1b0f7-b7a7-573d-8cf0-5c8d593b1432@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.DEO
+COLOR:yellow
+DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2026-12-21
+ \nUnit: Station 36 Assignment\nShift: B shift 12/21/2026\nPosition: E36-FF
+  3\nWork code: .DEO\nCode description: FD Duty Exchange - Off DEO
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -92,44 +84,45 @@ X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261213T130200Z
+DTSTAMP:20261225T031151Z
 UID:34637e18-1833-5c54-a40a-a01d01e62c77@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2026-12-27
- \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 3\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nNich
- ols 7\, Robert (AL/EO/TO)\nRichardson 12\, David (DP/EO/HM/TO)\nRieke 4\, 
- Courtney (PM)
-LAST-MODIFIED:20261213T130200Z
-LOCATION:Station 36 Assignment
+ \nUnit: R34\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nHought
+ aling 4\, Kent (EO/PM/TRT) — E34\nKillian 2\, Landon (PROBY) — E34\nNe
+ stor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT) — E34\nTwardowski 3\, Tate (.
+ PROV/PM) — R34
+LAST-MODIFIED:20261225T031151Z
+LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
+SUMMARY:⬜ FDRD · E36 · Firefighter
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:3c610f46-d5cd-5281-88be-3a1f8c08fb95@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2026-12-30
- \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 3\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nHuff
- man Lt-5\, Christopher (SWAT)\nNichols 7\, Robert (AL/EO/TO)\nRichardson 1
- 2\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
+ \nUnit: E36\nShift: B shift\nPosition: Firefighter\nWork code: FDRD\nCode 
+ description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nHuestis L
+ t-4\, Michael (ADC/LFTI) — E36\nRichardson 12\, David (DP/EO/HM/TO) — 
+ E36\nDavies Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nBrown 4\, Cra
+ ig (AL/EO/FTOPM/HM/PM) — S36\nHuffman Lt-5\, Christopher (SWAT) — S36
+ \nNichols 7\, Robert (AL/EO/TO) — S36
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -139,18 +132,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20270102T123000Z
 DTEND:20270103T123000Z
-DTSTAMP:20261219T123208Z
+DTSTAMP:20261225T031151Z
 UID:16c122f1-c715-5908-9259-fac46e4d46bf@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-02
  \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 3\nWork co
  de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
   36:\nDudley 12\, Richard (AL/EO)\nHuffman Lt-5\, Christopher (SWAT)\nMurp
- hy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)\nRoge
- rs Lt-2\, Bradley
-LAST-MODIFIED:20261219T123208Z
+ hy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)\nRich
+ ardson 12\, David (DP/EO/HM/TO)\nRogers Lt-2\, Bradley
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -184,9 +177,9 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20270108T123000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:758838d8-dbb1-56f0-97c4-f7f476151d36@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-08
@@ -194,8 +187,7 @@ DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-08
  de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
   36:\nHuestis Lt-4\, Michael (ADC/LFTI)\nHuffman Lt-5\, Christopher (SWAT)
  \nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)
- \nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -248,9 +240,9 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20270114T123000Z
 DTEND:20270115T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:b070563c-a0cc-5bcf-ae07-8c42fa3a9dbc@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-14
@@ -258,8 +250,8 @@ DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-14
  de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
   36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nHuff
  man Lt-5\, Christopher (SWAT)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\n
- Nichols 7\, Robert (AL/EO/TO)\nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+ Nichols 7\, Robert (AL/EO/TO)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -270,18 +262,17 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20270117T123000Z
 DTEND:20270118T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:7b6f78ea-cd8b-52ef-bd36-3cf421f05029@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-17
  \nUnit: Station 36 Assignment\nShift: B shift\nPosition: E36-FF 3\nWork co
  de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
   36:\nDudley 12\, Richard (AL/EO)\nHuffman Lt-5\, Christopher (SWAT)\nMurp
- hy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)\nRich
- ardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+ hy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -314,9 +305,9 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 36 Assignment · E36-FF 3
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:0d128413-14e5-53f8-9305-7bb137ce3e4f@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-23
@@ -324,8 +315,7 @@ DESCRIPTION:Employee: Murphy 4\, Sean (FTOPM/PM)\nRoster date: 2027-01-23
  de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
   36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFTI)\nJaco
  bs Lt-3\, Joshua (ALR36/HM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)
- \nNichols 7\, Robert (AL/EO/TO)\nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE

@@ -2,85 +2,26 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//TeleStaff Calendar Sync//Read-only roster subscriptions//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Jacobs Lt-3, Joshua (DP/HM/PM) — Work Roster
+X-WR-CALNAME:Jacobs Lt-3, Joshua (ALR36/HM/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
-BEGIN:VEVENT
-SUMMARY:🟪 HOLBKUSD · Station 35 Assignment · 35-LT
-DTSTART:20261217T123000Z
-DTEND:20261218T123000Z
-DTSTAMP:20261120T140232Z
-UID:85f0f89e-eb6c-5112-8ee3-3a44d8b1c415@telestaff-calendar-sync
-SEQUENCE:5
-CATEGORIES:.HOLBKUSD
-COLOR:plum
-DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (DP/HM/PM)\nRoster date: 2026-1
- 2-17\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWork c
- ode: .HOLBKUSD\nCode description: FD Holiday Bank - Use HOLBKUSD
-LAST-MODIFIED:20261120T140232Z
-LOCATION:Station 35 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#D4AAFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🟪 HOLBKUSD · Station 35 Assignment
-DTSTART:20261217T123000Z
-DTEND:20261218T123000Z
-DTSTAMP:20261120T140232Z
-UID:b8028605-8233-5434-b665-d7552fb2ec4f@telestaff-calendar-sync
-SEQUENCE:6
-CATEGORIES:.HOLBKUSD
-COLOR:plum
-DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (DP/HM/PM)\nRoster date: 2026-1
- 2-17\nUnit: Station 35 Assignment\nShift: A shift\nPosition: \nWork code: 
- .HOLBKUSD\nCode description: FD Holiday Bank - Use HOLBKUSD
-LAST-MODIFIED:20261120T140232Z
-LOCATION:Station 35 Assignment
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-ROSTER-COLOR:#D4AAFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · E35 · FD Lieutenant
-DTSTART:20261220T123000Z
-DTEND:20261221T123000Z
-DTSTAMP:20261217T133207Z
-UID:08053ec1-3ffd-5bac-a29f-4909707a68f6@telestaff-calendar-sync
-SEQUENCE:7
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 6-12-20\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
- RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
- DeSpirt\, Erick — D35\nKatsiyiannis 4\, Joseph (PM) — E35\nMelendez 12
- \, Ivan (EO/TO) — E35
-LAST-MODIFIED:20261217T133207Z
-LOCATION:E35
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟦 TRNGCME · Station 35 Assignment · 35-LT
 DTSTART:20261223T123000Z
-DTEND:20261223T173000Z
-DTSTAMP:20261214T173210Z
+DTEND:20261223T170000Z
+DTSTAMP:20261225T031151Z
 UID:104f9905-40a5-5174-a007-749698e5e8a6@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:TRNGCME
 COLOR:blue
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
  6-12-23\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
  k code: TRNGCME\nCode description: FD Training - CME TRNGCME\n\nOther staf
- f at Station 35:\nWeaver Lt-7\, William (ADC/LFTI/TRT) — D35\nMelendez 1
- 2\, Ivan (EO/TO) — E35\nRieke 4\, Courtney (PM) — E35
-LAST-MODIFIED:20261214T173210Z
+ f at Station 35:\nWeaver Lt-7\, William (ADC/LFTI/TRT) — D35\nKatsiyiann
+ is 4\, Joseph (PM) — R35\nMelendez 12\, Ivan (EO/TO) — R35
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 35 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -89,19 +30,19 @@ X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35
-DTSTART:20261223T173000Z
+DTSTART:20261223T170000Z
 DTEND:20261224T123000Z
-DTSTAMP:20261214T173210Z
+DTSTAMP:20261225T031151Z
 UID:2b07eb4b-4cb1-5006-a6cd-66f24e369265@telestaff-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
  6-12-23\nUnit: E35\nShift: A shift\nPosition: \nWork code: FDRD\nCode desc
  ription: FD Regular Duty FDRD\n\nOther staff at Station 35:\nWeaver Lt-7\,
-  William (ADC/LFTI/TRT) — D35\nMelendez 12\, Ivan (EO/TO) — E35\nRieke
-  4\, Courtney (PM) — E35
-LAST-MODIFIED:20261214T173210Z
+  William (ADC/LFTI/TRT) — D35\nKatsiyiannis 4\, Joseph (PM) — E35\nMel
+ endez 12\, Ivan (EO/TO) — E35
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -112,17 +53,17 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20261226T123000Z
 DTEND:20261227T123000Z
-DTSTAMP:20261123T094435Z
+DTSTAMP:20261225T031151Z
 UID:331eef40-7a4f-565a-b02d-9f55375f4cc4@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
  6-12-26\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
  RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
- Weaver Lt-7\, William (ADC/LFTI/TRT) — D35\nMelendez 12\, Ivan (EO/TO) 
- — E35\nRieke 4\, Courtney (PM) — E35
-LAST-MODIFIED:20261123T094435Z
+ Weaver Lt-7\, William (ADC/LFTI/TRT) — D35\nKatsiyiannis 4\, Joseph (PM)
+  — E35\nMelendez 12\, Ivan (EO/TO) — E35
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -133,17 +74,17 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20261229T123000Z
 DTEND:20261230T123000Z
-DTSTAMP:20261210T140159Z
+DTSTAMP:20261225T031151Z
 UID:db51e3f8-69b9-51a7-b9a7-56b43350f314@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
  6-12-29\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
  RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
- Weaver Lt-7\, William (ADC/LFTI/TRT) — D35\nMelendez 12\, Ivan (EO/TO) 
- — E35\nRieke 4\, Courtney (PM) — E35
-LAST-MODIFIED:20261210T140159Z
+ Weaver Lt-7\, William (ADC/LFTI/TRT) — D35\nKatsiyiannis 4\, Joseph (PM)
+  — E35\nMelendez 12\, Ivan (EO/TO) — E35
+LAST-MODIFIED:20261225T031151Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -193,84 +134,87 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270107T123000Z
 DTEND:20270108T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:11a3420e-e2d2-5f59-9b3d-1c72f4338262@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 7-01-07\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 35:\nDeSpirt\, Erick\nKatsiyiannis 4\, Joseph (PM)\nMelendez 12\, Iva
- n (EO/TO)\nRieke 4\, Courtney (PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ 7-01-07\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
+ DeSpirt\, Erick — D35\nMelendez 12\, Ivan (EO/TO) — E35\nRieke 4\, Cou
+ rtney (PM) — E35\nFigari 2\, Christopher (PROBY) — R35\nSchlatterer 4
+ \, Kyle (PM) — R35
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270110T123000Z
 DTEND:20270111T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:31ab070b-96bc-528f-a39c-b735c7d52219@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 7-01-10\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 35:\nDeSpirt\, Erick\nKatsiyiannis 4\, Joseph (PM)\nMelendez 12\, Iva
- n (EO/TO)\nRieke 4\, Courtney (PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ 7-01-10\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
+ DeSpirt\, Erick — D35\nMelendez 12\, Ivan (EO/TO) — E35\nRieke 4\, Cou
+ rtney (PM) — E35\nFigari 2\, Christopher (PROBY) — R35\nKatsiyiannis 4
+ \, Joseph (PM) — R35
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270113T123000Z
 DTEND:20270114T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:5ade6c1f-c865-5918-9812-d31c204c45ce@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 7-01-13\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 35:\nDeSpirt\, Erick\nKatsiyiannis 4\, Joseph (PM)\nMelendez 12\, Iva
- n (EO/TO)\nRieke 4\, Courtney (PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ 7-01-13\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
+ DeSpirt\, Erick — D35\nMello 8\, Elisa (EO/TRT) — E35\nRieke 4\, Court
+ ney (PM) — E35
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270116T123000Z
 DTEND:20270117T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:a43eadf5-c31b-5d1f-85bb-9f0b91356114@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 7-01-16\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 35:\nDeSpirt\, Erick\nKatsiyiannis 4\, Joseph (PM)\nMelendez 12\, Iva
- n (EO/TO)\nRieke 4\, Courtney (PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ 7-01-16\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
+ DeSpirt\, Erick — D35\nMelendez 12\, Ivan (EO/TO) — E35\nRieke 4\, Cou
+ rtney (PM) — E35\nFigari 2\, Christopher (PROBY) — R35\nSchlatterer 4
+ \, Kyle (PM) — R35
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -296,21 +240,21 @@ X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270122T123000Z
 DTEND:20270123T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:9a12cfa4-0e3c-5b3e-9250-d7c65f84ea15@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
- 7-01-22\nUnit: Station 35 Assignment\nShift: A shift\nPosition: 35-LT\nWor
- k code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Sta
- tion 35:\nDeSpirt\, Erick\nKatsiyiannis 4\, Joseph (PM)\nRieke 4\, Courtne
- y (PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ 7-01-22\nUnit: E35\nShift: A shift\nPosition: FD Lieutenant\nWork code: FD
+ RD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\n
+ DeSpirt\, Erick — D35\nMello 8\, Elisa (EO/TRT) — E35\nRieke 4\, Court
+ ney (PM) — E35
+LAST-MODIFIED:20261225T031151Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -320,9 +264,9 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEW · Station 36 Assignment
 DTSTART:20270123T123000Z
 DTEND:20270124T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:89df438b-d370-599b-b959-ab34ad19ffa6@telestaff-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
@@ -330,8 +274,7 @@ DESCRIPTION:Employee: Jacobs Lt-3\, Joshua (ALR36/HM/PM)\nRoster date: 202
  e: DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther staff at
   Station 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (ADC/LFT
  I)\nMurphy 4\, Sean (FTOPM/PM)\nMurphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)
- \nNichols 7\, Robert (AL/EO/TO)\nRichardson 12\, David (DP/EO/HM/TO)
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE

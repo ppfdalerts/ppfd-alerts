@@ -6,43 +6,43 @@ X-WR-CALNAME:Teramae 9, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT) — Work Ros
  ter
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-17
+X-ROSTER-FROM:2026-12-21
 X-ROSTER-THROUGH:2027-12-20
-BEGIN:VEVENT
-SUMMARY:🟧 PTU · Station 34 Assignment · 34-FF 3
-DTSTART:20261218T123000Z
-DTEND:20261219T123000Z
-DTSTAMP:20261117T033632Z
-UID:93684c17-4a70-54a9-85f5-41e19a10f04b@telestaff-calendar-sync
-SEQUENCE:4
-CATEGORIES:.PTU
-COLOR:sandybrown
-DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
- oster date: 2026-12-18\nUnit: Station 34 Assignment\nShift: B shift\nPosit
- ion: 34-FF 3\nWork code: .PTU\nCode description: FD Personal Time - Union 
- PTU
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 34 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFAA56
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🩷 VAS · Station 34 Assignment · 34-FF 3
 DTSTART:20261221T123000Z
 DTEND:20261222T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:2d163551-050e-5d61-a312-3d481ef7f1cf@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:.VAS
 COLOR:deeppink
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
  oster date: 2026-12-21\nUnit: Station 34 Assignment\nShift: B shift\nPosit
  ion: 34-FF 3\nWork code: .VAS\nCode description: FD Vacation - Union - Sch
  eduled VAS
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 34 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 VAS · Station33 Assignment · 33-FF 3
+DTSTART:20261221T123000Z
+DTEND:20261222T123000Z
+DTSTAMP:20261225T031151Z
+UID:64a25037-2f33-5d8c-b7bc-8d1f7d3b6598@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.VAS
+COLOR:deeppink
+DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
+ oster date: 2026-12-21\nUnit: Station33 Assignment\nShift: B shift 12/21/2
+ 026\nPosition: 33-FF 3\nWork code: .VAS\nCode description: FD Vacation - U
+ nion - Scheduled VAS
+LAST-MODIFIED:20261225T031151Z
+LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FF0083
@@ -89,44 +89,62 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
+SUMMARY:🟦 A33
+DTSTART:20261224T123000Z
+DTEND:20261225T123000Z
+DTSTAMP:20261225T031151Z
+UID:b401c111-dad2-5eb7-afb5-21edd93b068a@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^A33
+COLOR:lightblue
+DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
+ oster date: 2026-12-24\nShift: B shift\nPosition: \nWork code: ^A33\nCode 
+ description: FD Acting Lt. Pay - 33 A33
+LAST-MODIFIED:20261225T031151Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#AAD4FF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · T33 · Lieutenant
 DTSTART:20261227T123000Z
 DTEND:20261228T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:a0b087ec-49ac-5104-bcb3-08e0aacfdce0@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
- oster date: 2026-12-27\nUnit: Station 34 Assignment\nShift: B shift\nPosit
- ion: 34-FF 3\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nO
- ther staff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Ken
- t (EO/PM/TRT)\nNestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nSchultz 12\, 
- Daniel (AL/EO/HM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 34 Assignment
+ oster date: 2026-12-27\nUnit: T33\nShift: B shift\nPosition: Lieutenant\nW
+ ork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at S
+ tation 33:\nHamm 3\, Christina (.PROV/PM) — R33\nSagan 11\, Christopher 
+ (HM/PM) — R33\nPickett 12\, Jason (AL/ALR36/EO/FTOPM/HM/PM/TO) — T33\n
+ Vanderveer 4\, Tyler (FTOPM/PM) — T33
+LAST-MODIFIED:20261225T031151Z
+LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:0125e409-9e6a-5d3e-82cf-c92b5f0f3cc0@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
- oster date: 2026-12-30\nUnit: Station 34 Assignment\nShift: B shift\nPosit
- ion: 34-FF 3\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nO
- ther staff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Ken
- t (EO/PM/TRT)\nNestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nSchultz 12\, 
- Daniel (AL/EO/HM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 34 Assignment
+ oster date: 2026-12-30\nUnit: R34\nShift: B shift\nPosition: FD Firefighte
+ r\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff 
+ at Station 34:\nHoughtaling 4\, Kent (EO/PM/TRT) — E34\nNestor Lt-5\, Ja
+ red (ALR36/LFTI/PM/SWAT/TRT) — E34\nSchultz 12\, Daniel (AL/EO/HM/TRT) 
+ — E34\nTwardowski 3\, Tate (.PROV/PM) — R34
+LAST-MODIFIED:20261225T031151Z
+LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
@@ -179,18 +197,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
 DTSTART:20270108T123000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261225T031151Z
 UID:a9218817-36d1-529e-85b3-e834a5885c62@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
  oster date: 2027-01-08\nUnit: Station 34 Assignment\nShift: B shift\nPosit
  ion: 34-FF 3\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nO
  ther staff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Ken
- t (EO/PM/TRT)\nNestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nSchultz 12\, 
- Daniel (AL/EO/HM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
-LAST-MODIFIED:20261117T033632Z
+ t (EO/PM/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTwardowski 3\, Tate (.P
+ ROV/PM)
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 34 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -238,44 +256,41 @@ X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🩷 VAS · Station 34 Assignment
+SUMMARY:🩷 VAS · Station 34 Assignment · 34-FF 3
 DTSTART:20270117T123000Z
 DTEND:20270118T123000Z
-DTSTAMP:20261207T094526Z
+DTSTAMP:20261225T031151Z
 UID:7af9139a-bd90-56a2-b4f4-b9e3bdab59e9@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:.VAS
 COLOR:deeppink
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
  oster date: 2027-01-17\nUnit: Station 34 Assignment\nShift: B shift\nPosit
- ion: \nWork code: .VAS\nCode description: FD Vacation - Union - Scheduled 
- VAS\nRequest status: Pending approval
-LAST-MODIFIED:20261207T094526Z
+ ion: 34-FF 3\nWork code: .VAS\nCode description: FD Vacation - Union - Sch
+ eduled VAS
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 34 Assignment
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FF0083
-X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
+X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
 DTSTART:20270117T123000Z
 DTEND:20270118T123000Z
-DTSTAMP:20261207T094526Z
+DTSTAMP:20261225T031151Z
 UID:d588801a-65c1-5074-a94f-6cec12da7f5c@telestaff-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Teramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)\nR
  oster date: 2027-01-17\nUnit: Station 34 Assignment\nShift: B shift\nPosit
- ion: 34-FF 3\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nO
- ther staff at Station 34:\nBrennan 6\, Riley (EO/TRT)\nHoughtaling 4\, Ken
- t (EO/PM/TRT)\nNestor Lt-5\, Jared (ALR36/LFTI/PM/SWAT/TRT)\nTwardowski 3
- \, Tate (.PROV/PM)
-LAST-MODIFIED:20261207T094526Z
+ ion: 34-FF 3\nWork code: FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261225T031151Z
 LOCATION:Station 34 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
