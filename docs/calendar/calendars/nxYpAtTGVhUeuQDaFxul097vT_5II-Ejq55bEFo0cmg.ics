@@ -6,7 +6,7 @@ X-WR-CALNAME:Pavao 4, Ryan (PM/SWAT) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 X-ROSTER-FROM:2026-12-25
-X-ROSTER-THROUGH:2027-12-27
+X-ROSTER-THROUGH:2027-12-28
 BEGIN:VEVENT
 SUMMARY:⬛ OTF4V2 · R33 · FD Firefighter
 DTSTART:20261225T123000Z
@@ -339,23 +339,46 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🟨 DEO · Station33 Assignment · 33-FF 3
+SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 3
 DTSTART:20270129T123000Z
 DTEND:20270130T123000Z
-DTSTAMP:20261225T094413Z
-UID:b8fc2ba9-ee3b-5445-a0c2-04a5fd2f830b@telestaff-calendar-sync
-SEQUENCE:7
-CATEGORIES:.DEO
-COLOR:yellow
+DTSTAMP:20261228T094402Z
+UID:a9d75b3d-dda7-5a36-85c5-1927e634a43f@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
 DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-01-29\nU
- nit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 3\nWork code: .
- DEO\nCode description: FD Duty Exchange - Off DEO
-LAST-MODIFIED:20261225T094413Z
+ nit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 3\nWork code: F
+ DRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33:
+ \nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LFTI/L
+ R/PM/SWAT/TRT)\nKillian 2\, Landon (PROBY)\nNichols 7\, Robert (AL/EO/TO)
+ \nOyer 12\, Matthew (EO/HM/TO)\nVanderveer 4\, Tyler (FTOPM/PM)
+LAST-MODIFIED:20261228T094402Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFF00
+X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEO · Station33 Assignment
+DTSTART:20270129T123000Z
+DTEND:20270130T123000Z
+DTSTAMP:20261228T094402Z
+UID:b8fc2ba9-ee3b-5445-a0c2-04a5fd2f830b@telestaff-calendar-sync
+SEQUENCE:8
+CATEGORIES:.DEO
+COLOR:yellow
+DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-01-29\nU
+ nit: Station33 Assignment\nShift: B shift\nPosition: \nWork code: .DEO\nCo
+ de description: FD Duty Exchange - Off DEO\nRequest status: Pending approv
+ al
+LAST-MODIFIED:20261228T094402Z
+LOCATION:Station33 Assignment
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFF00
+X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟨 RDEW · Station33 Assignment
@@ -378,12 +401,32 @@ X-ROSTER-COLOR:#FFFF00
 X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🩷 VAS · Station33 Assignment
+DTSTART:20270201T123000Z
+DTEND:20270202T123000Z
+DTSTAMP:20261228T094402Z
+UID:5a65f00f-f87b-5e48-893f-4b27d82e99bf@telestaff-calendar-sync
+SEQUENCE:8
+CATEGORIES:.VAS
+COLOR:deeppink
+DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-02-01\nU
+ nit: Station33 Assignment\nShift: B shift\nPosition: \nWork code: .VAS\nCo
+ de description: FD Vacation - Union - Scheduled VAS\nRequest status: Pendi
+ ng approval
+LAST-MODIFIED:20261228T094402Z
+LOCATION:Station33 Assignment
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVAL_PENDING
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 3
 DTSTART:20270201T123000Z
 DTEND:20270202T123000Z
-DTSTAMP:20261219T094509Z
-UID:5a65f00f-f87b-5e48-893f-4b27d82e99bf@telestaff-calendar-sync
-SEQUENCE:7
+DTSTAMP:20261228T094402Z
+UID:87049cfc-acc6-5f82-80de-e9da58cb039b@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-02-01\nU
@@ -392,7 +435,7 @@ DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-02-01\nU
  \nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LFTI/L
  R/PM/SWAT/TRT)\nKillian 2\, Landon (PROBY)\nOyer 12\, Matthew (EO/HM/TO)\n
  Sagan 11\, Christopher (HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
-LAST-MODIFIED:20261219T094509Z
+LAST-MODIFIED:20261228T094402Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -2910,6 +2953,29 @@ DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-12-25\nU
  Killian 2\, Landon\nOyer 12\, Matthew (EO/HM/TO)\nSagan 11\, Christopher (
  HM/PM)\nVanderveer 4\, Tyler (FTOPM/PM)
 LAST-MODIFIED:20261225T094413Z
+LOCATION:Station33 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 3
+DTSTART:20271228T123000Z
+DTEND:20271229T123000Z
+DTSTAMP:20261228T094402Z
+UID:931c8667-fc7f-551c-ad29-40c7ad7db4a2@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Pavao 4\, Ryan (PM/SWAT)\nRoster date: 2027-12-28\nU
+ nit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 3\nWork code: F
+ DRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33:
+ \nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nDavies Lt-7\, Brian (ADC/LFTI/L
+ R/PM/SWAT/TRT)\nHamm 3\, Christina (.PROV/PM)\nKillian 2\, Landon\nOyer 12
+ \, Matthew (EO/HM/TO)\nSagan 11\, Christopher (HM/PM)\nVanderveer 4\, Tyle
+ r (FTOPM/PM)
+LAST-MODIFIED:20261228T094402Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
