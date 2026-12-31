@@ -5,49 +5,83 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Day Lt-7, Robert (PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
 BEGIN:VEVENT
 SUMMARY:🩷 OTV2 · E36
 DTSTART:20261228T163000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261228T120205Z
+DTSTAMP:20261231T180439Z
 UID:0b0a9f01-1b42-5f4e-9f28-3c197e311637@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:+OTV2
 COLOR:deeppink
 DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
  t: E36\nShift: C shift\nPosition: \nWork code: +OTV2\nCode description: FD
-  OT - Staffing - Voluntary2 OTV2\n\nOther staff at Station 36:\nDouglass 7
- \, Matthew (EO/PM/TO) — E36\nSwiger 12\, Daniel (EO/TO) — E36\nCoats L
- t-5\, Tyler (ADC/ALR36/PM/SWAT/TRT) — LR36\nFogarty 4\, Christopher (FTO
- PM/PM) — S36\nMello 8\, Elisa (EO/TRT) — S36\nRiley Lt-7\, Christopher
-  (ADC/HM/LFTI) — S36
-LAST-MODIFIED:20261228T120205Z
+  OT - Staffing - Voluntary2 OTV2
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟪 NS · Station 36 Assignment · LT-E36
+DTSTART:20261228T123000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:11a8f1ba-c15b-5145-8250-0c7ee074574a@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.NS
+COLOR:darkviolet
+DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
+ t: Station 36 Assignment\nShift: C shift 12/31/2026\nPosition: LT-E36\nWor
+ k code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261231T180439Z
+LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-X-ROSTER-COLOR:#FF0083
+X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬛ OTF4V2 · E36 · Lieutenant
 DTSTART:20261228T123000Z
 DTEND:20261228T163000Z
-DTSTAMP:20261228T190221Z
+DTSTAMP:20261231T180439Z
 UID:893b0d0a-88a4-5c53-8451-c179066cb047@telestaff-calendar-sync
-SEQUENCE:10
+SEQUENCE:11
 CATEGORIES:+OTF4V2
 COLOR:black
 DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
  t: E36\nShift: C shift\nPosition: Lieutenant\nWork code: +OTF4V2\nCode des
- cription: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2\n\nOther staff a
- t Station 36:\nMurphy 4\, Sean (FTOPM/PM) (12/28 07:30 EST – 12/28 08:30
-  EST)\nDouglass 7\, Matthew (EO/PM/TO) — E36\nSwiger 12\, Daniel (EO/TO)
-  — E36\nCoats Lt-5\, Tyler (ADC/ALR36/PM/SWAT/TRT) — LR36\nFogarty 4\,
-  Christopher (FTOPM/PM) — S36\nMello 8\, Elisa (EO/TRT) — S36\nRiley L
- t-7\, Christopher (ADC/HM/LFTI) — S36
-LAST-MODIFIED:20261228T190221Z
+ cription: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#000000
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬛ OTF4V2 · E36 · Lieutenant
+DTSTART:20261228T123000Z
+DTEND:20261228T163000Z
+DTSTAMP:20261231T180439Z
+UID:8e83f546-c68e-5339-b491-8c31031dc2f2@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTF4V2
+COLOR:black
+DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
+ t: E36\nShift: C shift 12/31/2026\nPosition: Lieutenant\nWork code: +OTF4V
+ 2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2\n\nOt
+ her staff at Station 36:\nMurphy 4\, Sean (FTOPM/PM) (12/28 07:30 EST – 
+ 12/28 08:30 EST)\nDouglass 7\, Matthew (EO/PM/TO) — E36\nSwiger 12\, Dan
+ iel (EO/TO) — E36\nCoats Lt-5\, Tyler (ADC/ALR36/PM/SWAT/TRT) — LR36\n
+ Fogarty 4\, Christopher (FTOPM/PM) — S36\nMello 8\, Elisa (EO/TRT) — S
+ 36\nRiley Lt-7\, Christopher (ADC/HM/LFTI) — S36
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -58,42 +92,85 @@ BEGIN:VEVENT
 SUMMARY:🟪 NS · Station 36 Assignment · LT-E36
 DTSTART:20261228T123000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261226T003159Z
+DTSTAMP:20261231T180439Z
 UID:93b49763-ef17-5f21-afdd-26a9db05f7e2@telestaff-calendar-sync
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:.NS
 COLOR:darkviolet
 DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
  t: Station 36 Assignment\nShift: C shift\nPosition: LT-E36\nWork code: .NS
  \nCode description: FD N/S Day NS
-LAST-MODIFIED:20261226T003159Z
+LAST-MODIFIED:20261231T180439Z
 LOCATION:Station 36 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#5F00BF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 OTV2 · E36
+DTSTART:20261228T163000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:b4802b24-a96d-5249-a0bf-e020e40b4bec@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTV2
+COLOR:deeppink
+DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-28\nUni
+ t: E36\nShift: C shift 12/31/2026\nPosition: \nWork code: +OTV2\nCode desc
+ ription: FD OT - Staffing - Voluntary2 OTV2\n\nOther staff at Station 36:
+ \nDouglass 7\, Matthew (EO/PM/TO) — E36\nSwiger 12\, Daniel (EO/TO) — 
+ E36\nCoats Lt-5\, Tyler (ADC/ALR36/PM/SWAT/TRT) — LR36\nFogarty 4\, Chri
+ stopher (FTOPM/PM) — S36\nMello 8\, Elisa (EO/TRT) — S36\nRiley Lt-7\,
+  Christopher (ADC/HM/LFTI) — S36
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-X-ROSTER-COLOR:#5F00BF
+X-ROSTER-COLOR:#FF0083
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20261231T123000Z
 DTEND:20270101T123000Z
-DTSTAMP:20261228T003201Z
+DTSTAMP:20261231T180439Z
+UID:96eb4df3-5bd8-5004-89a4-94635b17a543@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-31\nUni
+ t: E36\nShift: C shift 12/31/2026\nPosition: Lieutenant\nWork code: FDRD\n
+ Code description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nBrow
+ n 4\, Craig (AL/EO/FTOPM/HM/PM) — E36\nLangley 2\, Rebekah (PROBY) — E
+ 36\nBayes Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matthew (EO
+ /PM/TO) — S36\nFazekas Lt-7\, Brian (ALR36/PM) — S36 (01/01 05:00 EST 
+ – 01/01 07:30 EST)\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRiley Lt
+ -7\, Christopher (ADC/HM/LFTI) — S36 (12/31 07:30 EST – 01/01 05:00 ES
+ T)
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E36 · Lieutenant
+DTSTART:20261231T123000Z
+DTEND:20270101T123000Z
+DTSTAMP:20261231T180439Z
 UID:e5d78f46-8ff5-52f1-b3a5-7887a1b57a3f@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2026-12-31\nUni
  t: E36\nShift: C shift\nPosition: Lieutenant\nWork code: FDRD\nCode descri
- ption: FD Regular Duty FDRD\n\nOther staff at Station 36:\nBrown 4\, Craig
-  (AL/EO/FTOPM/HM/PM) — E36\nLangley 2\, Rebekah (PROBY) — E36\nBayes L
- t-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matthew (EO/PM/TO) —
-  S36\nFazekas Lt-7\, Brian (ALR36/PM) — S36 (01/01 05:00 EST – 01/01 0
- 7:30 EST)\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRiley Lt-7\, Christ
- opher (ADC/HM/LFTI) — S36 (12/31 07:30 EST – 01/01 05:00 EST)
-LAST-MODIFIED:20261228T003201Z
+ ption: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E36
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -120,22 +197,23 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · LT-E36
+SUMMARY:⬜ FDRD · E36 · Lieutenant
 DTSTART:20270106T123000Z
 DTEND:20270107T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:6af5b391-c3d4-5ddb-afee-3ba529da0aae@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Day Lt-7\, Robert (PM)\nRoster date: 2027-01-06\nUni
- t: Station 36 Assignment\nShift: C shift\nPosition: LT-E36\nWork code: FDR
- D\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nB
- rown 4\, Craig (AL/EO/FTOPM/HM/PM)\nCrabbe 12\, Christopher (EO/TO)\nDougl
- ass 7\, Matthew (EO/PM/TO)\nFogarty 4\, Christopher (FTOPM/PM)\nLangley 2
- \, Rebekah (PROBY)\nRiley Lt-7\, Christopher (ADC/HM/LFTI)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
+ t: E36\nShift: C shift\nPosition: Lieutenant\nWork code: FDRD\nCode descri
+ ption: FD Regular Duty FDRD\n\nOther staff at Station 36:\nBrown 4\, Craig
+  (AL/EO/FTOPM/HM/PM) — E36\nCrabbe 12\, Christopher (EO/TO) — E36\nBay
+ es Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matthew (EO/PM/TO)
+  — S36\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRiley Lt-7\, Christo
+ pher (ADC/HM/LFTI) — S36
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

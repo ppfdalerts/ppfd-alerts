@@ -5,62 +5,98 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Brennan 6, Riley (EO/TRT) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
 BEGIN:VEVENT
-SUMMARY:🩷 VAUS · Station 34 Assignment · 34-FF 4
-DTSTART:20261227T123000Z
-DTEND:20261228T123000Z
-DTSTAMP:20261226T193202Z
-UID:a40d046d-8863-5efa-a67b-65485b341113@telestaff-calendar-sync
-SEQUENCE:6
-CATEGORIES:.VAUS
-COLOR:deeppink
-DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-27
- \nUnit: Station 34 Assignment\nShift: B shift\nPosition: 34-FF 4\nWork cod
- e: .VAUS\nCode description: FD Vacation - Union - Unscheduled VAUS
-LAST-MODIFIED:20261226T193202Z
-LOCATION:Station 34 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FF0083
-X-ROSTER-REQUEST-STATUS:APPROVED
+SUMMARY:🟨 DEW · E35 · FD Firefighter
+DTSTART:20261228T123000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:16463230-75fe-5d9c-a49e-832e0f4ebb86@telestaff-calendar-sync
+SEQUENCE:9
+CATEGORIES:DEW
+COLOR:yellow
+DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-28
+ \nUnit: E35\nShift: C shift\nPosition: FD Firefighter\nWork code: DEW\nCod
+ e description: FD Duty Exchange - Working DEW
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟨 DEW · E35 · FD Firefighter
 DTSTART:20261228T123000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261228T120205Z
-UID:16463230-75fe-5d9c-a49e-832e0f4ebb86@telestaff-calendar-sync
-SEQUENCE:8
+DTSTAMP:20261231T180439Z
+UID:2a0537a9-ff74-575b-8fac-d34fba3323f1@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-28
- \nUnit: E35\nShift: C shift\nPosition: FD Firefighter\nWork code: DEW\nCod
- e description: FD Duty Exchange - Working DEW\n\nOther staff at Station 35
- :\nLarson\, Jeremie — D35\nBrown 4\, Craig (AL/EO/FTOPM/HM/PM) — E35\n
- Campbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — E35
-LAST-MODIFIED:20261228T120205Z
+ \nUnit: E35\nShift: C shift 12/31/2026\nPosition: FD Firefighter\nWork cod
+ e: DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther staff at
+  Station 35:\nLarson\, Jeremie — D35\nBrown 4\, Craig (AL/EO/FTOPM/HM/PM
+ ) — E35\nCampbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — E35
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFF00
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🩷 DE35 · {.FD Firefighter}
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:cc0db1b5-71fc-5815-bf2a-175197f14995@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^DE35
+COLOR:brown
+DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-30
+ \nShift: B shift 12/31/2026\nPosition: {.FD Firefighter}\nWork code: ^DE35
+ \nCode description: FD Driver's Pay - E35 DE35
+LAST-MODIFIED:20261231T180439Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#7F003F
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Firefighter EO
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261226T010229Z
+DTSTAMP:20261231T180439Z
 UID:cf00d7a7-c347-5c32-b376-d623a83276af@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-30
  \nUnit: E35\nShift: B shift\nPosition: FD Firefighter EO\nWork code: FDRD
- \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\nFo
- rtenbery\, Michael — D35\nCarr 12\, Ryan (EO/PM/TO) — E35\nRogers Lt-2
- \, Bradley — E35
-LAST-MODIFIED:20261226T010229Z
+ \nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E35 · FD Firefighter EO
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:f8c514a3-5f40-5242-8a9d-3f8c51b947d2@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2026-12-30
+ \nUnit: E35\nShift: B shift 12/31/2026\nPosition: FD Firefighter EO\nWork 
+ code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
+ on 35:\nFortenbery\, Michael — D35\nCarr 12\, Ryan (EO/PM/TO) — E35\nR
+ ogers Lt-2\, Bradley — E35
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -89,42 +125,67 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 4
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20270105T123000Z
 DTEND:20270106T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:02e4a67f-a909-5da9-b70a-ecb482f04430@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2027-01-05
- \nUnit: Station 34 Assignment\nShift: B shift\nPosition: 34-FF 4\nWork cod
- e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
- 34:\nHoughtaling 4\, Kent (EO/PM/TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)
- \nTeramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 34 Assignment
+ \nUnit: R34\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD\nCo
+ de description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nPavao 
+ 4\, Ryan (PM/SWAT) — E34\nSchultz 12\, Daniel (AL/EO/HM/TRT) — E34\nTe
+ ramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT) — E34\nHoughtaling 4\, K
+ ent (EO/PM/TRT) — R34
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 4
+SUMMARY:⬜ FDRD · E35 · FD Firefighter EO
 DTSTART:20270108T123000Z
-DTEND:20270109T123000Z
-DTSTAMP:20261227T183213Z
+DTEND:20270108T170000Z
+DTSTAMP:20261231T180439Z
 UID:4f80b8f2-788f-5811-85ac-1eb862478511@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2027-01-08
- \nUnit: Station 34 Assignment\nShift: B shift\nPosition: 34-FF 4\nWork cod
- e: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 
- 34:\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM)\nHoughtaling 4\, Kent (EO/PM/
- TRT)\nSchultz 12\, Daniel (AL/EO/HM/TRT)\nTwardowski 3\, Tate (.PROV/PM)
-LAST-MODIFIED:20261227T183213Z
-LOCATION:Station 34 Assignment
+ \nUnit: E35\nShift: B shift\nPosition: FD Firefighter EO\nWork code: FDRD
+ \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\nRo
+ gers Lt-2\, Bradley\nFortenbery\, Michael — D35\nCarr 12\, Ryan (EO/PM/T
+ O) — E35\nPavao 4\, Ryan (PM/SWAT) — E35\nPickett 12\, Jason (AL/ALR36
+ /EO/FTOPM/HM/PM/TO) — E35
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · S36
+DTSTART:20270108T170000Z
+DTEND:20270109T123000Z
+DTSTAMP:20261231T180439Z
+UID:e65ef9e8-81fd-5622-9c9d-bcd56b5173db@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Brennan 6\, Riley (EO/TRT)\nRoster date: 2027-01-08
+ \nUnit: S36\nShift: B shift\nPosition: \nWork code: FDRD\nCode description
+ : FD Regular Duty FDRD\n\nOther staff at Station 36:\nHuestis Lt-4\, Micha
+ el (ADC/LFTI) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nVander
+ veer 4\, Tyler (FTOPM/PM) — E36\nDavies Lt-7\, Brian (ADC/LFTI/LR/PM/SWA
+ T/TRT) — LR36\nHuffman Lt-5\, Christopher (SWAT) — S36\nPavao 4\, Ryan
+  (PM/SWAT) — S36
+LAST-MODIFIED:20261231T180439Z
+LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

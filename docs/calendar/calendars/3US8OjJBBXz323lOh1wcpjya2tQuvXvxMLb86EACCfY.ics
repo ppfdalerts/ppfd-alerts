@@ -5,60 +5,40 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Murphy 8, Patrick (AL/ALR36/EO/FTOPM/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
 BEGIN:VEVENT
-SUMMARY:🟨 RDEO · Station 36 Assignment · 36-FF 2
-DTSTART:20261227T123000Z
-DTEND:20261228T123000Z
-DTSTAMP:20261213T130200Z
-UID:6ac090e2-0aee-5899-b402-60258f508ea0@telestaff-calendar-sync
-SEQUENCE:7
-CATEGORIES:.RDEO
-COLOR:yellow
-DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
- te: 2026-12-27\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-
- FF 2\nWork code: .RDEO\nCode description: FD Reverse Duty Exchange Off RDE
- O
-LAST-MODIFIED:20261213T130200Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFF00
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · 36-FF 2
-DTSTART:20261227T123000Z
-DTEND:20261228T123000Z
-DTSTAMP:20261213T130200Z
-UID:97013319-092f-5c51-a4ac-1345ed622f84@telestaff-calendar-sync
-SEQUENCE:8
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
- te: 2026-12-27\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-
- FF 2\nWork code: FDRD\nCode description: FD Regular Duty FDRD
-LAST-MODIFIED:20261213T130200Z
+SUMMARY:🟪 NS · Station 36 Assignment · 36-FF 2
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:b34ac3f9-972a-5963-8f3c-a10198a34b9b@telestaff-calendar-sync
+SEQUENCE:5
+CATEGORIES:.NS
+COLOR:darkviolet
+DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/PM)\nRoster date: 20
+ 26-12-30\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-FF 2\n
+ Work code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261231T180439Z
 LOCATION:Station 36 Assignment
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
-X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🟪 NS · Station 36 Assignment · 36-FF 2
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261117T033632Z
-UID:b34ac3f9-972a-5963-8f3c-a10198a34b9b@telestaff-calendar-sync
-SEQUENCE:4
+DTSTAMP:20261231T180439Z
+UID:dd6801eb-80b2-52d1-ac59-87544d269696@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:.NS
 COLOR:darkviolet
 DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/PM)\nRoster date: 20
- 26-12-30\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-FF 2\n
- Work code: .NS\nCode description: FD N/S Day NS
-LAST-MODIFIED:20261117T033632Z
+ 26-12-30\nUnit: Station 36 Assignment\nShift: B shift 12/31/2026\nPosition
+ : 36-FF 2\nWork code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261231T180439Z
 LOCATION:Station 36 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -66,22 +46,44 @@ X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · S36 · FD Firefighter
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20270102T123000Z
 DTEND:20270103T123000Z
-DTSTAMP:20261227T140202Z
+DTSTAMP:20261231T180439Z
 UID:353a9501-23ec-5050-ba86-cbbc6d30ceac@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
- te: 2027-01-02\nUnit: S36\nShift: B shift\nPosition: FD Firefighter\nWork 
+ te: 2027-01-02\nUnit: R34\nShift: B shift\nPosition: FD Firefighter\nWork 
  code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 36:\nNichols 7\, Robert (AL/EO/TO) — E36\nPavao 4\, Ryan (PM/SWAT) 
+ on 34:\nHoughtaling 4\, Kent (EO/PM/TRT) — E34\nSchultz 12\, Daniel (AL/
+ EO/HM/TRT) — E34\nTeramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/TRT) — 
+ E34\nTwardowski 3\, Tate (.PROV/PM) — R34
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · S36 · FD Firefighter
+DTSTART:20270105T123000Z
+DTEND:20270106T123000Z
+DTSTAMP:20261231T180439Z
+UID:94e2338f-1135-50d7-a667-b4a1f8411251@telestaff-calendar-sync
+SEQUENCE:7
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
+ te: 2027-01-05\nUnit: S36\nShift: B shift\nPosition: FD Firefighter\nWork 
+ code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
+ on 36:\nMurphy 4\, Sean (FTOPM/PM) — E36\nNichols 7\, Robert (AL/EO/TO) 
  — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nDavies Lt-7\, Brian 
  (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nDudley 12\, Richard (AL/EO) — S36\nH
  uffman Lt-5\, Christopher (SWAT) — S36
-LAST-MODIFIED:20261227T140202Z
+LAST-MODIFIED:20261231T180439Z
 LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -89,44 +91,22 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · 36-FF 2
-DTSTART:20270105T123000Z
-DTEND:20270106T123000Z
-DTSTAMP:20261204T094535Z
-UID:94e2338f-1135-50d7-a667-b4a1f8411251@telestaff-calendar-sync
-SEQUENCE:6
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
- te: 2027-01-05\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-
- FF 2\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther sta
- ff at Station 36:\nDudley 12\, Richard (AL/EO)\nHuestis Lt-4\, Michael (AD
- C/LFTI)\nHuffman Lt-5\, Christopher (SWAT)\nMurphy 4\, Sean (FTOPM/PM)\nNi
- chols 7\, Robert (AL/EO/TO)\nRichardson 12\, David (DP/EO/HM/TO)\nDavies L
- t-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36
-LAST-MODIFIED:20261204T094535Z
-LOCATION:Station 36 Assignment
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · 36-FF 2
+SUMMARY:⬜ FDRD · T33 · Lieutenant
 DTSTART:20270108T123000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261225T031151Z
+DTSTAMP:20261231T180439Z
 UID:2e670221-d898-5720-9e77-8c20c9745450@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Murphy 8\, Patrick (AL/ALR36/EO/FTOPM/PM)\nRoster da
- te: 2027-01-08\nUnit: Station 36 Assignment\nShift: B shift\nPosition: 36-
- FF 2\nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther sta
- ff at Station 36:\nHuestis Lt-4\, Michael (ADC/LFTI)\nHuffman Lt-5\, Chris
- topher (SWAT)\nMurphy 4\, Sean (FTOPM/PM)\nNichols 7\, Robert (AL/EO/TO)
-LAST-MODIFIED:20261225T031151Z
-LOCATION:Station 36 Assignment
+ te: 2027-01-08\nUnit: T33\nShift: B shift\nPosition: Lieutenant\nWork code
+ : FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 3
+ 3:\nKillian 2\, Landon (PROBY) — R33\nSagan 11\, Christopher (HM/PM) —
+  R33\nHamm 3\, Christina (.PROV/PM) — T33\nOyer 12\, Matthew (EO/HM/TO) 
+ — T33
+LAST-MODIFIED:20261231T180439Z
+LOCATION:T33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Stephens 3, Mark (.PROV/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
@@ -30,15 +30,34 @@ BEGIN:VEVENT
 SUMMARY:🟨 RDEO · Station 34 Assignment · 34-FF 3
 DTSTART:20261228T123000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261215T230133Z
+DTSTAMP:20261231T180439Z
 UID:6db1446a-1d01-528a-95f5-1803196c835f@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:.RDEO
 COLOR:yellow
 DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2026-12-2
  8\nUnit: Station 34 Assignment\nShift: C shift\nPosition: 34-FF 3\nWork co
  de: .RDEO\nCode description: FD Reverse Duty Exchange Off RDEO
-LAST-MODIFIED:20261215T230133Z
+LAST-MODIFIED:20261231T180439Z
+LOCATION:Station 34 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 RDEO · Station 34 Assignment · 34-FF 3
+DTSTART:20261228T123000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:a91d103f-5a53-5bf7-b2ea-b8fd63d88fb6@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.RDEO
+COLOR:yellow
+DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2026-12-2
+ 8\nUnit: Station 34 Assignment\nShift: C shift 12/31/2026\nPosition: 34-FF
+  3\nWork code: .RDEO\nCode description: FD Reverse Duty Exchange Off RDEO
+LAST-MODIFIED:20261231T180439Z
 LOCATION:Station 34 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -49,19 +68,37 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEW · E36 · Firefighter
 DTSTART:20261229T123000Z
 DTEND:20261230T123000Z
-DTSTAMP:20261229T140236Z
+DTSTAMP:20261231T180439Z
 UID:5c6e1313-d171-50c6-a4ba-b90552d81398@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2026-12-2
  9\nUnit: E36\nShift: A shift\nPosition: Firefighter\nWork code: DEW\nCode 
- description: FD Duty Exchange - Working DEW\n\nOther staff at Station 36:
- \nFazekas Lt-7\, Brian (ALR36/PM) — E36\nTwardowski 12\, Derek (EO/PM/TO
- ) — E36\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — LR36\nDean 8\, Jame
- s (AL/EO/TO/TRT) — S36\nRieke 4\, Courtney (PM) — S36\nSalas 4\, Joshu
- a (EO/FTOPM/HM/PM) — S36
-LAST-MODIFIED:20261229T140236Z
+ description: FD Duty Exchange - Working DEW
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEW · E36 · Firefighter
+DTSTART:20261229T123000Z
+DTEND:20261230T123000Z
+DTSTAMP:20261231T180439Z
+UID:b5ab2293-7c76-5c7a-a7b0-0761ffc6d5c2@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:DEW
+COLOR:yellow
+DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2026-12-2
+ 9\nUnit: E36\nShift: A shift 12/31/2026\nPosition: Firefighter\nWork code:
+  DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther staff at S
+ tation 36:\nFazekas Lt-7\, Brian (ALR36/PM) — E36\nTwardowski 12\, Derek
+  (EO/PM/TO) — E36\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — LR36\nDea
+ n 8\, James (AL/EO/TO/TRT) — S36\nRieke 4\, Courtney (PM) — S36\nSalas
+  4\, Joshua (EO/FTOPM/HM/PM) — S36
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -71,17 +108,20 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20261231T123000Z
 DTEND:20270101T123000Z
-DTSTAMP:20261229T183214Z
-UID:8ab7cc2f-d8f3-55aa-9b13-cf15a400b7c0@telestaff-calendar-sync
-SEQUENCE:9
+DTSTAMP:20261231T180439Z
+UID:88572f6d-7176-548a-b408-cad140bd4749@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Stephens 3\, Mark\nRoster date: 2026-12-31\nUnit: R3
- 4\nShift: C shift\nPosition: FD Firefighter\nWork code: FDRD\nCode descrip
- tion: FD Regular Duty FDRD\n\nOther staff at Station 34:\nCampbell 4\, Jon
- athan (DP/EO/HM/PM/SWAT) — E34\nChagoya 4\, Celsojulian (PM) — E34\nCi
- nko 4\, Zachery (FTOPM/PM) — R34
-LAST-MODIFIED:20261229T183214Z
+ 4\nShift: C shift 12/31/2026\nPosition: FD Firefighter\nWork code: FDRD\nC
+ ode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nCampb
+ ell 4\, Jonathan (DP/EO/HM/PM/SWAT) — E34\nChagoya 4\, Celsojulian (PM) 
+ — E34\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/PM/SWAT) — E34 (12/31 08:3
+ 0 EST – 01/01 07:30 EST)\nTeramae 9\, Zachary (AL/ALR36/DP/FTOPM/HM/PM/T
+ RT) — E34 (12/31 07:30 EST – 12/31 08:30 EST)\nCinko 4\, Zachery (FTOP
+ M/PM) — R34
+LAST-MODIFIED:20261231T180439Z
 LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -90,20 +130,39 @@ X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · R34 · FD Firefighter
+DTSTART:20261231T123000Z
+DTEND:20270101T123000Z
+DTSTAMP:20261231T180439Z
+UID:8ab7cc2f-d8f3-55aa-9b13-cf15a400b7c0@telestaff-calendar-sync
+SEQUENCE:10
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Stephens 3\, Mark\nRoster date: 2026-12-31\nUnit: R3
+ 4\nShift: C shift\nPosition: FD Firefighter\nWork code: FDRD\nCode descrip
+ tion: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20270103T123000Z
 DTEND:20270104T123000Z
-DTSTAMP:20261228T120205Z
+DTSTAMP:20261231T180439Z
 UID:e4f79bde-7809-52ac-8f24-3c1b76fcd051@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2027-01-0
  3\nUnit: R34\nShift: C shift\nPosition: FD Firefighter\nWork code: FDRD\nC
- ode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nChago
- ya 4\, Celsojulian (PM) — E34\nGrigsby 4\, Brandon (EO/PM/TRT) — E34\n
- Ras 8\, Kasey (AL/ALR36/EO/FTOPM/PM/SWAT/TO) — E34\nCinko 4\, Zachery (F
- TOPM/PM) — R34
-LAST-MODIFIED:20261228T120205Z
+ ode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nGrigs
+ by 4\, Brandon (EO/PM/TRT) — E34\nMcGinnis 5\, Levi (AL/DP/EO/FTOPM/HM/P
+ M/SWAT) — E34\nRas 8\, Kasey (AL/ALR36/EO/FTOPM/PM/SWAT/TO) — E34\nCin
+ ko 4\, Zachery (FTOPM/PM) — R34
+LAST-MODIFIED:20261231T180439Z
 LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -111,22 +170,22 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 34 Assignment · 34-FF 3
+SUMMARY:⬜ FDRD · R34 · FD Firefighter
 DTSTART:20270106T123000Z
 DTEND:20270107T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:40e77972-2cf4-578e-a6bb-a28889d32f38@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Stephens 3\, Mark (.PROV/PM)\nRoster date: 2027-01-0
- 6\nUnit: Station 34 Assignment\nShift: C shift\nPosition: 34-FF 3\nWork co
- de: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station
-  34:\nChagoya 4\, Celsojulian (PM)\nCinko 4\, Zachery (FTOPM/PM)\nConnolly
-  Lt-7\, Christopher (ADC/TRT)\nGrigsby 4\, Brandon (EO/PM/TRT)\nKillian 12
- \, Timothy (AL/EO/TO/TRT)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 34 Assignment
+ 6\nUnit: R34\nShift: C shift\nPosition: FD Firefighter\nWork code: FDRD\nC
+ ode description: FD Regular Duty FDRD\n\nOther staff at Station 34:\nCinko
+  4\, Zachery (FTOPM/PM) — E34\nConnolly Lt-7\, Christopher (ADC/TRT) —
+  E34\nKillian 12\, Timothy (AL/EO/TO/TRT) — E34\nGrigsby 4\, Brandon (EO
+ /PM/TRT) — R34
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

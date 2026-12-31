@@ -5,46 +5,24 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Vanderveer 4, Tyler (FTOPM/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
-BEGIN:VEVENT
-SUMMARY:⬜ FDRD · R33 · FD Firefighter
-DTSTART:20261227T123000Z
-DTEND:20261228T123000Z
-DTSTAMP:20261226T200212Z
-UID:7f62ece7-03a8-5f85-b1df-6645b85e264e@telestaff-calendar-sync
-SEQUENCE:9
-CATEGORIES:FDRD
-COLOR:white
-DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
- 2-27\nUnit: R33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD
- \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nHa
- mm 3\, Christina (.PROV/PM) — R33\nKillian 2\, Landon (PROBY) — T33\nP
- ickett 12\, Jason (AL/ALR36/EO/FTOPM/HM/PM/TO) — T33\nTeramae 9\, Zachar
- y (AL/ALR36/DP/FTOPM/HM/PM/TRT) — T33
-LAST-MODIFIED:20261226T200212Z
-LOCATION:R33
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-X-ROSTER-COLOR:#FFFFFF
-X-ROSTER-REQUEST-STATUS:APPROVED
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🩷 OTV2 · R34
 DTSTART:20261229T163000Z
 DTEND:20261230T123000Z
-DTSTAMP:20261229T020238Z
-UID:73cb0c40-0582-52b7-9009-8625d0660342@telestaff-calendar-sync
+DTSTAMP:20261231T180439Z
+UID:2c0a5ad6-507b-5f98-aec3-9e40231c22e6@telestaff-calendar-sync
 SEQUENCE:0
 CATEGORIES:+OTV2
 COLOR:deeppink
 DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
- 2-29\nUnit: R34\nShift: A shift\nPosition: \nWork code: +OTV2\nCode descri
- ption: FD OT - Staffing - Voluntary2 OTV2\n\nOther staff at Station 34:\nM
- ello 8\, Elisa (EO/TRT) — E34\nOrtiz 8\, Reuben (AL/FTOPM/PM/TRT) — E3
- 4\nSchlatterer 4\, Kyle (PM) — E34\nWhiteley\, Aden (.PROV/PROBY) — R3
- 4
-LAST-MODIFIED:20261229T020238Z
+ 2-29\nUnit: R34\nShift: A shift 12/31/2026\nPosition: \nWork code: +OTV2\n
+ Code description: FD OT - Staffing - Voluntary2 OTV2\n\nOther staff at Sta
+ tion 34:\nMello 8\, Elisa (EO/TRT) — E34\nOrtiz 8\, Reuben (AL/FTOPM/PM/
+ TRT) — E34\nSchlatterer 4\, Kyle (PM) — E34\nWhiteley\, Aden (.PROV/PR
+ OBY) — R34
+LAST-MODIFIED:20261231T180439Z
 LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -52,21 +30,77 @@ X-ROSTER-COLOR:#FF0083
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🟧 TRPAY · {.FD Firefighter}
+DTSTART:20261229T123000Z
+DTEND:20261229T133000Z
+DTSTAMP:20261231T180439Z
+UID:40af966a-ee0e-5e6c-ae93-9c13081037e2@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:TRPAY
+COLOR:navajowhite
+DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
+ 2-29\nShift: Shift 12/31/2026\nPosition: {.FD Firefighter}\nWork code: TRP
+ AY\nCode description: FD Transport Pay TRPAY
+LAST-MODIFIED:20261231T180439Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#FFD4AA
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 OTV2 · R34
+DTSTART:20261229T163000Z
+DTEND:20261230T123000Z
+DTSTAMP:20261231T180439Z
+UID:73cb0c40-0582-52b7-9009-8625d0660342@telestaff-calendar-sync
+SEQUENCE:1
+CATEGORIES:+OTV2
+COLOR:deeppink
+DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
+ 2-29\nUnit: R34\nShift: A shift\nPosition: \nWork code: +OTV2\nCode descri
+ ption: FD OT - Staffing - Voluntary2 OTV2
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FF0083
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⬛ OTF4V2 · R34 · FD Firefighter
 DTSTART:20261229T123000Z
 DTEND:20261229T163000Z
-DTSTAMP:20261229T020238Z
+DTSTAMP:20261231T180439Z
 UID:b8043164-f022-5a9d-b1d5-3d8c11167145@telestaff-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:+OTF4V2
 COLOR:black
 DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
  2-29\nUnit: R34\nShift: A shift\nPosition: FD Firefighter\nWork code: +OTF
- 4V2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2\n\n
- Other staff at Station 34:\nMello 8\, Elisa (EO/TRT) — E34\nOrtiz 8\, Re
- uben (AL/FTOPM/PM/TRT) — E34\nSchlatterer 4\, Kyle (PM) — E34\nWhitele
- y\, Aden (.PROV/PROBY) — R34
-LAST-MODIFIED:20261229T020238Z
+ 4V2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2 OTF4V2
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R34
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#000000
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬛ OTF4V2 · R34 · FD Firefighter
+DTSTART:20261229T123000Z
+DTEND:20261229T163000Z
+DTSTAMP:20261231T180439Z
+UID:cfba3455-3119-5933-8a87-1630b8ee4863@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:+OTF4V2
+COLOR:black
+DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
+ 2-29\nUnit: R34\nShift: A shift 12/31/2026\nPosition: FD Firefighter\nWork
+  code: +OTF4V2\nCode description: FD OT - Staffing - 1st 4 Hours Voluntar2
+  OTF4V2\n\nOther staff at Station 34:\nMello 8\, Elisa (EO/TRT) — E34\nO
+ rtiz 8\, Reuben (AL/FTOPM/PM/TRT) — E34\nSchlatterer 4\, Kyle (PM) — E
+ 34\nWhiteley\, Aden (.PROV/PROBY) — R34
+LAST-MODIFIED:20261231T180439Z
 LOCATION:R34
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -77,15 +111,34 @@ BEGIN:VEVENT
 SUMMARY:🟪 NS · Station33 Assignment · 33-FF 4
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:4f9125a5-abb9-5799-8063-0ed75a4bf0b8@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:.NS
 COLOR:darkviolet
 DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
  2-30\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 4\nWork 
  code: .NS\nCode description: FD N/S Day NS
-LAST-MODIFIED:20261117T033632Z
+LAST-MODIFIED:20261231T180439Z
+LOCATION:Station33 Assignment
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#5F00BF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟪 NS · Station33 Assignment · 33-FF 4
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:bb8a59d7-12a7-5cee-9823-ee563da2f206@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:.NS
+COLOR:darkviolet
+DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2026-1
+ 2-30\nUnit: Station33 Assignment\nShift: B shift 12/31/2026\nPosition: 33-
+ FF 4\nWork code: .NS\nCode description: FD N/S Day NS
+LAST-MODIFIED:20261231T180439Z
 LOCATION:Station33 Assignment
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -114,44 +167,47 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 4
+SUMMARY:⬜ FDRD · R33 · FD Firefighter
 DTSTART:20270105T123000Z
 DTEND:20270106T123000Z
-DTSTAMP:20261204T094535Z
+DTSTAMP:20261231T180439Z
 UID:0b346ded-7839-5cc7-9b66-a744f683fdf8@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2027-0
- 1-05\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 4\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 33:\nKillian 2\, Landon (PROBY)\nPavao 4\, Ryan (PM/SWAT)\nSagan 11\, C
- hristopher (HM/PM)\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/PM) — T33\nHamm 
- 3\, Christina (.PROV/PM) — T33\nOyer 12\, Matthew (EO/HM/TO) — T33
-LAST-MODIFIED:20261204T094535Z
-LOCATION:Station33 Assignment
+ 1-05\nUnit: R33\nShift: B shift\nPosition: FD Firefighter\nWork code: FDRD
+ \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 33:\nHa
+ mm 3\, Christina (.PROV/PM) — R33\nBrooke Lt-7\, Timothy (ADC/ALR36/HM/P
+ M) — T33\nKillian 2\, Landon (PROBY) — T33\nOyer 12\, Matthew (EO/HM/T
+ O) — T33\nSagan 11\, Christopher (HM/PM) — T33
+LAST-MODIFIED:20261231T180439Z
+LOCATION:R33
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station33 Assignment · 33-FF 4
+SUMMARY:⬜ FDRD · E36 · Firefighter
 DTSTART:20270108T123000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261202T094443Z
+DTSTAMP:20261231T180439Z
 UID:3e833f6d-31fb-5819-b31a-041e9e28df07@telestaff-calendar-sync
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Vanderveer 4\, Tyler (FTOPM/PM)\nRoster date: 2027-0
- 1-08\nUnit: Station33 Assignment\nShift: B shift\nPosition: 33-FF 4\nWork 
- code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Stati
- on 33:\nDavies Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT)\nHamm 3\, Christina 
- (.PROV/PM)\nKillian 2\, Landon (PROBY)\nOyer 12\, Matthew (EO/HM/TO)\nPava
- o 4\, Ryan (PM/SWAT)\nSagan 11\, Christopher (HM/PM)
-LAST-MODIFIED:20261202T094443Z
-LOCATION:Station33 Assignment
+ 1-08\nUnit: E36\nShift: B shift\nPosition: Firefighter\nWork code: FDRD\nC
+ ode description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nHuffm
+ an Lt-5\, Christopher (SWAT) (01/08 07:30 EST – 01/08 12:00 EST)\nHuesti
+ s Lt-4\, Michael (ADC/LFTI) — E36\nRichardson 12\, David (DP/EO/HM/TO) 
+ — E36\nDavies Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nBrennan 6
+ \, Riley (EO/TRT) — S36 (01/08 12:00 EST – 01/09 07:30 EST)\nHuffman L
+ t-5\, Christopher (SWAT) — S36 (01/08 12:00 EST – 01/09 07:30 EST)\nPa
+ vao 4\, Ryan (PM/SWAT) — S36 (01/08 12:00 EST – 01/09 07:30 EST)
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF

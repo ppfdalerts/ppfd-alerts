@@ -5,24 +5,23 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Rogers Lt-2, Bradley — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Lieutenant
-DTSTART:20261227T123000Z
-DTEND:20261228T123000Z
-DTSTAMP:20261227T130200Z
-UID:251f4220-308f-5fe4-87e6-a5af5e7ebc8f@telestaff-calendar-sync
-SEQUENCE:10
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:163fbeb4-2fa3-5c9b-a99d-41b8bf496f60@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
-DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2026-12-27\nUnit
- : E35\nShift: B shift\nPosition: FD Lieutenant\nWork code: FDRD\nCode desc
- ription: FD Regular Duty FDRD\n\nOther staff at Station 35:\nJacobs Lt-3\,
-  Joshua (ALR36/HM/PM) (12/27 07:30 EST – 12/27 07:45 EST)\nFortenbery\, 
- Michael — D35\nCarr 12\, Ryan (EO/PM/TO) — E35\nRieke 4\, Courtney (PM
- ) — E35
-LAST-MODIFIED:20261227T130200Z
+DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2026-12-30\nUnit
+ : E35\nShift: B shift 12/31/2026\nPosition: FD Lieutenant\nWork code: FDRD
+ \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\nFo
+ rtenbery\, Michael — D35\nBrennan 6\, Riley (EO/TRT) — E35\nCarr 12\, 
+ Ryan (EO/PM/TO) — E35
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -33,20 +32,18 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261226T010229Z
+DTSTAMP:20261231T180439Z
 UID:4defa5d9-1ad8-5ef9-9e03-03c87be154b9@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2026-12-30\nUnit
  : E35\nShift: B shift\nPosition: FD Lieutenant\nWork code: FDRD\nCode desc
- ription: FD Regular Duty FDRD\n\nOther staff at Station 35:\nFortenbery\, 
- Michael — D35\nBrennan 6\, Riley (EO/TRT) — E35\nCarr 12\, Ryan (EO/PM
- /TO) — E35
-LAST-MODIFIED:20261226T010229Z
+ ription: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -54,17 +51,35 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEW · E35 · FD Lieutenant
 DTSTART:20261231T123000Z
 DTEND:20270101T123000Z
-DTSTAMP:20261229T153212Z
+DTSTAMP:20261231T180439Z
 UID:0ec813ec-e106-5b08-a5c4-de366bb7d5e4@telestaff-calendar-sync
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2026-12-31\nUnit
  : E35\nShift: C shift\nPosition: FD Lieutenant\nWork code: DEW\nCode descr
- iption: FD Duty Exchange - Working DEW\n\nOther staff at Station 35:\nLars
- on\, Jeremie — D35\nWyatt 4\, Zachary (DP/EO/FTOPM/HM/PM) — E35\nZentz
-  2\, Jordyn (.PROV/PM/PROBY) — E35
-LAST-MODIFIED:20261229T153212Z
+ iption: FD Duty Exchange - Working DEW
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEW · E35 · FD Lieutenant
+DTSTART:20261231T123000Z
+DTEND:20270101T123000Z
+DTSTAMP:20261231T180439Z
+UID:a3435270-d8c4-5921-b3c3-9ca7410fca97@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:DEW
+COLOR:yellow
+DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2026-12-31\nUnit
+ : E35\nShift: C shift 12/31/2026\nPosition: FD Lieutenant\nWork code: DEW
+ \nCode description: FD Duty Exchange - Working DEW\n\nOther staff at Stati
+ on 35:\nLarson\, Jeremie — D35\nWyatt 4\, Zachary (DP/EO/FTOPM/HM/PM) 
+ — E35\nZentz 2\, Jordyn (.PROV/PM/PROBY) — E35
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -110,45 +125,68 @@ X-ROSTER-COLOR:#5F00BF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20270105T123000Z
 DTEND:20270106T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:de7594d2-7245-5289-a0c1-b5fc59a00d4b@telestaff-calendar-sync
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2027-01-05\nUnit
- : Station 35 Assignment\nShift: B shift\nPosition: 35-LT\nWork code: FDRD
- \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\nCa
- rr 12\, Ryan (EO/PM/TO)\nFortenbery\, Michael\nPickett 12\, Jason (AL/ALR3
- 6/EO/FTOPM/HM/PM/TO)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ : E35\nShift: B shift\nPosition: FD Lieutenant\nWork code: FDRD\nCode desc
+ ription: FD Regular Duty FDRD\n\nOther staff at Station 35:\nFortenbery\, 
+ Michael — D35\nHuestis Lt-4\, Michael (ADC/LFTI) — D35\nCarr 12\, Ryan
+  (EO/PM/TO) — E35\nPickett 12\, Jason (AL/ALR36/EO/FTOPM/HM/PM/TO) — E
+ 35
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 35 Assignment · 35-LT
-DTSTART:20270108T123000Z
+SUMMARY:⬜ FDRD · E35
+DTSTART:20270108T170000Z
 DTEND:20270109T123000Z
-DTSTAMP:20261117T033632Z
-UID:f0475cd0-4671-59f0-8444-3788ffcb4eb8@telestaff-calendar-sync
-SEQUENCE:4
+DTSTAMP:20261231T180439Z
+UID:cb40078d-facb-5242-b6b6-9d50c47e5d62@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2027-01-08\nUnit
- : Station 35 Assignment\nShift: B shift\nPosition: 35-LT\nWork code: FDRD
- \nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:\nCa
- rr 12\, Ryan (EO/PM/TO)\nFortenbery\, Michael\nPickett 12\, Jason (AL/ALR3
- 6/EO/FTOPM/HM/PM/TO)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 35 Assignment
+ : E35\nShift: B shift\nPosition: \nWork code: FDRD\nCode description: FD R
+ egular Duty FDRD\n\nOther staff at Station 35:\nFortenbery\, Michael — D
+ 35\nCarr 12\, Ryan (EO/PM/TO) — E35\nPickett 12\, Jason (AL/ALR36/EO/FTO
+ PM/HM/PM/TO) — E35
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟩 AdminDuty · Station 35 Assignment · 35-LT
+DTSTART:20270108T123000Z
+DTEND:20270108T170000Z
+DTSTAMP:20261231T180439Z
+UID:f0475cd0-4671-59f0-8444-3788ffcb4eb8@telestaff-calendar-sync
+SEQUENCE:5
+CATEGORIES:AdminDuty
+COLOR:lime
+DESCRIPTION:Employee: Rogers Lt-2\, Bradley\nRoster date: 2027-01-08\nUnit
+ : Station 35 Assignment\nShift: B shift\nPosition: 35-LT\nWork code: Admin
+ Duty\nCode description: FD Admin Duty AdminDuty\n\nOther staff at Station 
+ 35:\nFortenbery\, Michael — D35\nBrennan 6\, Riley (EO/TRT) — E35\nCar
+ r 12\, Ryan (EO/PM/TO) — E35\nPavao 4\, Ryan (PM/SWAT) — E35\nPickett 
+ 12\, Jason (AL/ALR36/EO/FTOPM/HM/PM/TO) — E35
+LAST-MODIFIED:20261231T180439Z
+LOCATION:Station 35 Assignment
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#00FF00
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT

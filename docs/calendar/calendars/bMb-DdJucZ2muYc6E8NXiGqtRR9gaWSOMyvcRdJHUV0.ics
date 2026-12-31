@@ -5,23 +5,41 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Brown 4, Craig (AL/EO/FTOPM/HM/PM) — Work Roster
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
-X-ROSTER-FROM:2026-12-27
+X-ROSTER-FROM:2026-12-28
 X-ROSTER-THROUGH:2027-12-29
+BEGIN:VEVENT
+SUMMARY:🟦 A35 · {.FD Firefighter}
+DTSTART:20261228T123000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:0ea10d88-ca2a-581b-947d-adcffadffeee@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^A35
+COLOR:lightblue
+DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
+ 26-12-28\nShift: C shift 12/31/2026\nPosition: {.FD Firefighter}\nWork cod
+ e: ^A35\nCode description: FD Acting Lt. Pay - 35 A35
+LAST-MODIFIED:20261231T180439Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#AAD4FF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E35 · FD Lieutenant
 DTSTART:20261228T123000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261228T120205Z
-UID:5ee024bb-bbdf-54e7-bc3a-332a32e5784e@telestaff-calendar-sync
-SEQUENCE:13
+DTSTAMP:20261231T180439Z
+UID:5ed72bcb-03a2-546e-a4dd-a5f05b56e134@telestaff-calendar-sync
+SEQUENCE:0
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
- 26-12-28\nUnit: E35\nShift: C shift\nPosition: FD Lieutenant\nWork code: F
- DRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 35:
- \nLarson\, Jeremie — D35\nBrennan 6\, Riley (EO/TRT) — E35\nCampbell 4
- \, Jonathan (DP/EO/HM/PM/SWAT) — E35
-LAST-MODIFIED:20261228T120205Z
+ 26-12-28\nUnit: E35\nShift: C shift 12/31/2026\nPosition: FD Lieutenant\nW
+ ork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at S
+ tation 35:\nLarson\, Jeremie — D35\nBrennan 6\, Riley (EO/TRT) — E35\n
+ Campbell 4\, Jonathan (DP/EO/HM/PM/SWAT) — E35
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E35
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -29,20 +47,39 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E35 · FD Lieutenant
+DTSTART:20261228T123000Z
+DTEND:20261229T123000Z
+DTSTAMP:20261231T180439Z
+UID:5ee024bb-bbdf-54e7-bc3a-332a32e5784e@telestaff-calendar-sync
+SEQUENCE:14
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
+ 26-12-28\nUnit: E35\nShift: C shift\nPosition: FD Lieutenant\nWork code: F
+ DRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E35
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🟦 A35 · {.FD Firefighter}
 DTSTART:20261228T123000Z
 DTEND:20261229T123000Z
-DTSTAMP:20261228T120205Z
+DTSTAMP:20261231T180439Z
 UID:e57a886d-debe-5718-aa2c-12f165d76a4b@telestaff-calendar-sync
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:^A35
 COLOR:lightblue
 DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
  26-12-28\nShift: C shift\nPosition: {.FD Firefighter}\nWork code: ^A35\nCo
  de description: FD Acting Lt. Pay - 35 A35
-LAST-MODIFIED:20261228T120205Z
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+LAST-MODIFIED:20261231T180439Z
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 X-ROSTER-COLOR:#AAD4FF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
@@ -50,19 +87,37 @@ BEGIN:VEVENT
 SUMMARY:🟨 DEW · S36 · FD Firefighter
 DTSTART:20261230T123000Z
 DTEND:20261231T123000Z
-DTSTAMP:20261226T010229Z
+DTSTAMP:20261231T180439Z
 UID:02f73cbe-a938-5c86-9f89-4d6b35156b16@telestaff-calendar-sync
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:DEW
 COLOR:yellow
 DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
  26-12-30\nUnit: S36\nShift: B shift\nPosition: FD Firefighter\nWork code: 
- DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther staff at St
- ation 36:\nHuestis Lt-4\, Michael (ADC/LFTI) — E36\nPavao 4\, Ryan (PM/S
- WAT) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nDavies Lt-7\, B
- rian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nHuffman Lt-5\, Christopher (SWAT)
-  — S36\nNichols 7\, Robert (AL/EO/TO) — S36
-LAST-MODIFIED:20261226T010229Z
+ DEW\nCode description: FD Duty Exchange - Working DEW
+LAST-MODIFIED:20261231T180439Z
+LOCATION:S36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFF00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🟨 DEW · S36 · FD Firefighter
+DTSTART:20261230T123000Z
+DTEND:20261231T123000Z
+DTSTAMP:20261231T180439Z
+UID:055215eb-c2b9-5a13-9672-1ee8f2c73e03@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:DEW
+COLOR:yellow
+DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
+ 26-12-30\nUnit: S36\nShift: B shift 12/31/2026\nPosition: FD Firefighter\n
+ Work code: DEW\nCode description: FD Duty Exchange - Working DEW\n\nOther 
+ staff at Station 36:\nHuestis Lt-4\, Michael (ADC/LFTI) — E36\nPavao 4\,
+  Ryan (PM/SWAT) — E36\nRichardson 12\, David (DP/EO/HM/TO) — E36\nDavi
+ es Lt-7\, Brian (ADC/LFTI/LR/PM/SWAT/TRT) — LR36\nHuffman Lt-5\, Christo
+ pher (SWAT) — S36\nNichols 7\, Robert (AL/EO/TO) — S36
+LAST-MODIFIED:20261231T180439Z
 LOCATION:S36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -72,20 +127,58 @@ BEGIN:VEVENT
 SUMMARY:⬜ FDRD · E36 · Engine Operator
 DTSTART:20261231T123000Z
 DTEND:20270101T123000Z
-DTSTAMP:20261228T003201Z
+DTSTAMP:20261231T180439Z
 UID:6d967df5-7f38-5d1b-b61f-1c9ab663a1d0@telestaff-calendar-sync
-SEQUENCE:7
+SEQUENCE:8
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
  26-12-31\nUnit: E36\nShift: C shift\nPosition: Engine Operator\nWork code:
-  FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36
- :\nDay Lt-7\, Robert (PM) — E36\nLangley 2\, Rebekah (PROBY) — E36\nBa
- yes Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matthew (EO/PM/TO
- ) — S36\nFazekas Lt-7\, Brian (ALR36/PM) — S36 (01/01 05:00 EST – 01
- /01 07:30 EST)\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRiley Lt-7\, C
- hristopher (ADC/HM/LFTI) — S36 (12/31 07:30 EST – 01/01 05:00 EST)
-LAST-MODIFIED:20261228T003201Z
+  FDRD\nCode description: FD Regular Duty FDRD
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-ROSTER-COLOR:#FFFFFF
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🩷 DE36 · {.FD Firefighter}
+DTSTART:20261231T123000Z
+DTEND:20270101T123000Z
+DTSTAMP:20261231T180439Z
+UID:8b52634a-d854-5859-9086-04fc492a3901@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:^DE36
+COLOR:brown
+DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
+ 26-12-31\nShift: C shift 12/31/2026\nPosition: {.FD Firefighter}\nWork cod
+ e: ^DE36\nCode description: FD Driver's Pay - E36 DE36
+LAST-MODIFIED:20261231T180439Z
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-ROSTER-COLOR:#7F003F
+X-ROSTER-REQUEST-STATUS:APPROVED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⬜ FDRD · E36 · Engine Operator
+DTSTART:20261231T123000Z
+DTEND:20270101T123000Z
+DTSTAMP:20261231T180439Z
+UID:c1f81a60-6db5-54f7-868a-c185e558da67@telestaff-calendar-sync
+SEQUENCE:0
+CATEGORIES:FDRD
+COLOR:white
+DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
+ 26-12-31\nUnit: E36\nShift: C shift 12/31/2026\nPosition: Engine Operator
+ \nWork code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff a
+ t Station 36:\nDay Lt-7\, Robert (PM) — E36\nLangley 2\, Rebekah (PROBY)
+  — E36\nBayes Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matth
+ ew (EO/PM/TO) — S36\nFazekas Lt-7\, Brian (ALR36/PM) — S36 (01/01 05:0
+ 0 EST – 01/01 07:30 EST)\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRi
+ ley Lt-7\, Christopher (ADC/HM/LFTI) — S36 (12/31 07:30 EST – 01/01 05
+ :00 EST)
+LAST-MODIFIED:20261231T180439Z
 LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -115,22 +208,23 @@ X-ROSTER-COLOR:#FFFFFF
 X-ROSTER-REQUEST-STATUS:APPROVED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⬜ FDRD · Station 36 Assignment · 36-FF 4
+SUMMARY:⬜ FDRD · E36 · Firefighter
 DTSTART:20270106T123000Z
 DTEND:20270107T123000Z
-DTSTAMP:20261117T033632Z
+DTSTAMP:20261231T180439Z
 UID:72835028-5a88-5056-a44b-b07eb1e77911@telestaff-calendar-sync
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:FDRD
 COLOR:white
 DESCRIPTION:Employee: Brown 4\, Craig (AL/EO/FTOPM/HM/PM)\nRoster date: 20
- 27-01-06\nUnit: Station 36 Assignment\nShift: C shift\nPosition: 36-FF 4\n
- Work code: FDRD\nCode description: FD Regular Duty FDRD\n\nOther staff at 
- Station 36:\nCrabbe 12\, Christopher (EO/TO)\nDay Lt-7\, Robert (PM)\nDoug
- lass 7\, Matthew (EO/PM/TO)\nFogarty 4\, Christopher (FTOPM/PM)\nLangley 2
- \, Rebekah (PROBY)\nRiley Lt-7\, Christopher (ADC/HM/LFTI)
-LAST-MODIFIED:20261117T033632Z
-LOCATION:Station 36 Assignment
+ 27-01-06\nUnit: E36\nShift: C shift\nPosition: Firefighter\nWork code: FDR
+ D\nCode description: FD Regular Duty FDRD\n\nOther staff at Station 36:\nC
+ rabbe 12\, Christopher (EO/TO) — E36\nDay Lt-7\, Robert (PM) — E36\nBa
+ yes Lt-7\, Wesley (ADC/LR/PM/TRT) — LR36\nDouglass 7\, Matthew (EO/PM/TO
+ ) — S36\nFogarty 4\, Christopher (FTOPM/PM) — S36\nRiley Lt-7\, Christ
+ opher (ADC/HM/LFTI) — S36
+LAST-MODIFIED:20261231T180439Z
+LOCATION:E36
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-ROSTER-COLOR:#FFFFFF
